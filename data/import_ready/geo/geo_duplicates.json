@@ -1,0 +1,30 @@
+{
+  "duplicateCoordinates": [
+    {
+      "coordinate": "9.43123,77.55784",
+      "stops": [
+        "bp_27_new_bus_stand_rajapalayam",
+        "bp_27_bus_stand"
+      ],
+      "distinctStops": 2
+    },
+    {
+      "coordinate": "8.87368,78.02721",
+      "stops": [
+        "bp_lap-7_ottapidaram",
+        "bp_lap-7_puthiyamputhur"
+      ],
+      "distinctStops": 2
+    }
+  ],
+  "sharedPhysicalStops": [
+    {
+      "name": "COLLECTOR OFFICE",
+      "place": "VIRUDHUNAGAR",
+      "ids": [
+        "bp_lap-12_collector_office",
+        "bp_18_collector_office"
+      ]
+    }
+  ]
+}
