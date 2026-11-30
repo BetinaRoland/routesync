@@ -9,7 +9,7 @@ route_1,,unresolved,bp_1_jeba_garden,JEBA GARDEN,TIRUNELVELI,
 route_1,,unresolved,bp_1_pushpalatha_school,PUSHPALATHA SCHOOL,TIRUNELVELI,
 route_1,,unresolved,bp_1_sudalai_kovil,SUDALAI KOVIL,TIRUNELVELI,
 route_1,,unresolved,bp_1_xerox_point,XEROX POINT,TIRUNELVELI,
-route_2,1,derived_road_distance_to_college_farthest_first,bp_2_kadambur_road,KADAMBUR ROAD,KAYATHAR,24.16
+route_2,1,derived_road_distance_to_college_farthest_first,bp_2_kadambur_road,KADAMBUR ROAD,KAYATHAR,24.44
 route_2,,unresolved,bp_2_idaiseval_chathirapatti,IDAISEVAL(CHATHIRAPATTI),KAYATHAR,
 route_2,,unresolved,bp_2_new_bus_stand,NEW BUS STAND,KAYATHAR,
 route_2,,unresolved,bp_2_sivanarayanan_kalyanamandapam,SIVANARAYANAN KALYANAMANDAPAM,KAYATHAR,
@@ -83,10 +83,10 @@ route_14,,unresolved,bp_14_pandavarmangalam,PANDAVARMANGALAM,DURAIYUR,
 route_14,,unresolved,bp_14_sivanthi_patti,SIVANTHI PATTI,DURAIYUR,
 route_14,,unresolved,bp_14_john_born_kovilpatti,JOHN BORN,KOVILPATTI,
 route_14,,unresolved,bp_14_kamanayakanpatti_puthiyamputhur,KAMANAYAKANPATTI,PUTHIYAMPUTHUR,
-route_15,1,derived_road_distance_to_college_farthest_first,bp_15_venkatachalapuram,VENKATACHALAPURAM,SATTUR,29.70
-route_15,2,derived_road_distance_to_college_farthest_first,bp_15_bus_stand,BUS STAND,SATTUR,27.50
-route_15,3,derived_road_distance_to_college_farthest_first,bp_15_uppathur,UPPATHUR,SATTUR,24.19
-route_15,4,derived_road_distance_to_college_farthest_first,bp_15_odaipatti,ODAIPATTI,SATTUR,19.22
+route_15,1,derived_road_distance_to_college_farthest_first,bp_15_venkatachalapuram,VENKATACHALAPURAM,SATTUR,29.98
+route_15,2,derived_road_distance_to_college_farthest_first,bp_15_bus_stand,BUS STAND,SATTUR,27.78
+route_15,3,derived_road_distance_to_college_farthest_first,bp_15_uppathur,UPPATHUR,SATTUR,24.46
+route_15,4,derived_road_distance_to_college_farthest_first,bp_15_odaipatti,ODAIPATTI,SATTUR,19.49
 route_15,,unresolved,bp_15_fire_service,FIRE SERVICE,SATTUR,
 route_15,,unresolved,bp_15_k_r_mill,K.R.MILL,SATTUR,
 route_15,,unresolved,bp_15_n_subbiahpuram,N.SUBBIAHPURAM,SATTUR,
@@ -97,7 +97,7 @@ route_15,,unresolved,bp_15_prc_depo,PRC DEPO,SATTUR,
 route_15,,unresolved,bp_15_river_bridge,RIVER BRIDGE,SATTUR,
 route_15,,unresolved,bp_15_sadayampatti,SADAYAMPATTI,SATTUR,
 route_15,,unresolved,bp_15_valli_mill,VALLI MILL,SATTUR,
-route_16,1,derived_road_distance_to_college_farthest_first,bp_16_bus_stand,BUS STAND,SIVAKASI,44.30
+route_16,1,derived_road_distance_to_college_farthest_first,bp_16_bus_stand,BUS STAND,SIVAKASI,44.58
 route_16,,unresolved,bp_16_anupankulam,ANUPANKULAM,SIVAKASI,
 route_16,,unresolved,bp_16_chinnakamanpatti,CHINNAKAMANPATTI,SIVAKASI,
 route_16,,unresolved,bp_16_mani_nagar,MANI NAGAR,SIVAKASI,
@@ -111,12 +111,12 @@ route_17,,unresolved,bp_17_town,TOWN,TIRUNELVELI,
 route_17,,unresolved,bp_17_valukodai,VALUKODAI,TIRUNELVELI,
 route_18,,unresolved,bp_18_library,LIBRARY,VIRUDHUNAGAR,
 route_18,,unresolved,bp_18_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,
-route_18,3,derived_road_distance_to_college_farthest_first,bp_18_nadar_school,NADAR SCHOOL,KOVILPATTI,6.83
+route_18,3,derived_road_distance_to_college_farthest_first,bp_18_nadar_school,NADAR SCHOOL,KOVILPATTI,7.11
 route_18,,unresolved,bp_18_nhss_saravana_stores,NHSS(SARAVANA STORES),KOVILPATTI,
 route_18,,unresolved,bp_18_naduvapatti,NADUVAPATTI,VIRUDHUNAGAR,
 route_18,,unresolved,bp_18_post_office,POST OFFICE,VIRUDHUNAGAR,
 route_18,,unresolved,bp_18_soolakarai,SOOLAKARAI,VIRUDHUNAGAR,
-route_19,1,derived_road_distance_to_college_farthest_first,bp_19_bus_stand,BUS STAND,KOVILPATTI,4.90
+route_19,1,derived_road_distance_to_college_farthest_first,bp_19_bus_stand,BUS STAND,KOVILPATTI,5.18
 route_19,,unresolved,bp_19_by_pass,BY PASS,KOVILPATTI,
 route_19,,unresolved,bp_19_subway,SUBWAY,KOVILPATTI,
 route_19,,unresolved,bp_19_tvs,TVS,KOVILPATTI,
@@ -145,7 +145,7 @@ route_23,,unresolved,bp_23_savalaperi,SAVALAPERI,TIRUNELVELI,
 route_23,,unresolved,bp_23_shanthi_sweets,SHANTHI SWEETS,TIRUNELVELI,
 route_23,,unresolved,bp_23_tv_point,TV POINT,TIRUNELVELI,
 route_23,,unresolved,bp_23_vaikal_palam,VAIKAL PALAM,TIRUNELVELI,
-route_24,1,derived_road_distance_to_college_farthest_first,bp_24_padma_hospital,PADMA HOSPITAL,KOVILPATTI,5.29
+route_24,1,derived_road_distance_to_college_farthest_first,bp_24_padma_hospital,PADMA HOSPITAL,KOVILPATTI,5.56
 route_24,,unresolved,bp_24_arun_bakkery,ARUN BAKKERY,KOVILPATTI,
 route_24,,unresolved,bp_24_market,MARKET,KOVILPATTI,
 route_24,,unresolved,bp_24_new_road_railway_station,NEW ROAD RAILWAY STATION,KOVILPATTI,
@@ -186,7 +186,7 @@ route_28,,unresolved,bp_28_thachanallur_byepass,THACHANALLUR BYEPASS,TIRUNELVELI
 route_28,,unresolved,bp_28_xavier_colony,XAVIER COLONY,TIRUNELVELI,
 route_29,,unresolved,bp_29_sankarankovil,SANKARANKOVIL,SANKARANKOVIL,
 route_29,,unresolved,bp_29_shanthi_clinic,SHANTHI CLINIC,SANKARANKOVIL,
-route_29,3,derived_road_distance_to_college_farthest_first,bp_29_bus_stand,BUS STAND,SANKARANKOVIL,35.06
+route_29,3,derived_road_distance_to_college_farthest_first,bp_29_bus_stand,BUS STAND,SANKARANKOVIL,35.33
 route_29,,unresolved,bp_29_pillayarkovilstop,PILLAYARKOVILSTOP,KALUGUMALAI,
 route_29,,unresolved,bp_29_assembly_lodge,ASSEMBLY LODGE,SANKARANKOVIL,
 route_29,,unresolved,bp_29_new_bus_stand,NEW BUS STAND,SANKARANKOVIL,
@@ -248,7 +248,7 @@ route_lap-7,,unresolved,bp_lap-7_ottapidaram,OTTAPIDARAM,PUTHIYAMPUTHUR,
 route_lap-7,,unresolved,bp_lap-7_puthiyamputhur,PUTHIYAMPUTHUR,PUTHIYAMPUTHUR,
 route_lap-7,,unresolved,bp_lap-7_kuruvinatham,KURUVINATHAM,PUTHIYAMPUTHUR,
 route_lap-7,,unresolved,bp_lap-7_pasuvanthanai,PASUVANTHANAI,PUTHIYAMPUTHUR,
-route_lap-8,1,derived_road_distance_to_college_farthest_first,bp_lap-8_manthithoppu,MANTHITHOPPU,MANTHITHOPPU,7.11
+route_lap-8,1,derived_road_distance_to_college_farthest_first,bp_lap-8_manthithoppu,MANTHITHOPPU,MANTHITHOPPU,7.38
 route_lap-8,,unresolved,bp_lap-8_annai_therasa_nagar_kovilpatti,ANNAI THERASA NAGAR,KOVILPATTI,
 route_lap-8,,unresolved,bp_lap-8_eb_colony,EB COLONY,KOVILPATTI,
 route_lap-8,,unresolved,bp_lap-8_salaiputhur,SALAIPUTHUR,KOVILPATTI,
@@ -263,7 +263,7 @@ route_lap-8,,unresolved,bp_lap-8_liberty,LIBERTY,MANTHITHOPPU,
 route_lap-8,,unresolved,bp_lap-8_punitha_ohm,PUNITHA OHM,MANTHITHOPPU,
 route_lap-8,,unresolved,bp_lap-8_velsmahal,VELSMAHAL,MANTHITHOPPU,
 route_lap-8,,unresolved,bp_lap-8_pasuvanthanai,PASUVANTHANAI,PUTHIYAMPUTHUR,
-route_lap-10,1,derived_road_distance_to_college_farthest_first,bp_lap-10_kadalaiyur,KADALAIYUR,KADALAIYUR,16.15
+route_lap-10,1,derived_road_distance_to_college_farthest_first,bp_lap-10_kadalaiyur,KADALAIYUR,KADALAIYUR,16.43
 route_lap-10,,unresolved,bp_lap-10_lingampatti,LINGAMPATTI,KADALAIYUR,
 route_lap-11,,unresolved,bp_lap-11_gvn_college,GVN COLLEGE,ILLAYARASANENTHAL,
 route_lap-11,,unresolved,bp_lap-11_illayarasanenthal,ILLAYARASANENTHAL,ILLAYARASANENTHAL,

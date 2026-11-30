@@ -1,7 +1,7 @@
 {
   "college": {
-    "lat": 9.147855,
-    "lng": 77.8348368
+    "lat": 9.1484,
+    "lng": 77.8324
   },
-  "source": "nominatim"
+  "source": "supplied"
 }
