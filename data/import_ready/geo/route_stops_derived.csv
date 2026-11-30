@@ -110,7 +110,7 @@ route_17,,unresolved,bp_17_thondar_sannathi,THONDAR SANNATHI,TIRUNELVELI,
 route_17,,unresolved,bp_17_town,TOWN,TIRUNELVELI,
 route_17,,unresolved,bp_17_valukodai,VALUKODAI,TIRUNELVELI,
 route_18,,unresolved,bp_18_library,LIBRARY,VIRUDHUNAGAR,
-route_18,,unresolved,bp_18_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,
+route_18,2,derived_road_distance_to_college_farthest_first,bp_18_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,50.02
 route_18,3,derived_road_distance_to_college_farthest_first,bp_18_nadar_school,NADAR SCHOOL,KOVILPATTI,7.11
 route_18,,unresolved,bp_18_nhss_saravana_stores,NHSS(SARAVANA STORES),KOVILPATTI,
 route_18,,unresolved,bp_18_naduvapatti,NADUVAPATTI,VIRUDHUNAGAR,
@@ -274,7 +274,7 @@ route_lap-11,,unresolved,bp_lap-11_radhakrisnan_nagar,RADHAKRISNAN NAGAR,ILLAYAR
 route_lap-11,,unresolved,bp_lap-11_sai_nagar,SAI NAGAR,ILLAYARASANENTHAL,
 route_lap-11,,unresolved,bp_lap-11_sai_ram_nagar,SAI RAM NAGAR,ILLAYARASANENTHAL,
 route_lap-11,,unresolved,bp_lap-11_sri_sairam_nagar,SRI SAIRAM NAGAR,ILLAYARASANENTHAL,
-route_lap-12,,unresolved,bp_lap-12_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,
+route_lap-12,1,derived_road_distance_to_college_farthest_first,bp_lap-12_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,50.02
 route_lap-12,,unresolved,bp_lap-12_padanthal_bypass,PADANTHAL BYPASS,SATTUR,
 route_lap-12,,unresolved,bp_lap-12_govt_hospital,GOVT HOSPITAL,VIRUDHUNAGAR,
 route_lap-12,,unresolved,bp_lap-12_karumathi_madam,KARUMATHI MADAM,VIRUDHUNAGAR,

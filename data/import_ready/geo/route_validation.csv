@@ -13,7 +13,7 @@ route_14,14,10,0,bp_14_duraisamypuram;bp_14_duraiyur;bp_14_essar_bulk;bp_14_john
 route_15,15,14,4,bp_15_fire_service;bp_15_k_r_mill;bp_15_n_subbiahpuram;bp_15_ngo_colony;bp_15_padanthal_bypass;bp_15_police_station;bp_15_prc_depo;bp_15_river_bridge;bp_15_sadayampatti;bp_15_valli_mill,,thoothukudi_virudhunagar,,false,false
 route_16,16,4,1,bp_16_anupankulam;bp_16_chinnakamanpatti;bp_16_mani_nagar,,thoothukudi_virudhunagar,,false,false
 route_17,17,8,0,bp_17_arunagiri_theater;bp_17_ganesh_theatre;bp_17_kalanai_school;bp_17_katchi_mandapam;bp_17_pothys;bp_17_thondar_sannathi;bp_17_town;bp_17_valukodai,,thoothukudi_tirunelveli,,false,false
-route_18,18,7,1,bp_18_library;bp_18_collector_office;bp_18_nhss_saravana_stores;bp_18_naduvapatti;bp_18_post_office;bp_18_soolakarai,,thoothukudi_virudhunagar,,false,false
+route_18,18,7,2,bp_18_library;bp_18_nhss_saravana_stores;bp_18_naduvapatti;bp_18_post_office;bp_18_soolakarai,,thoothukudi_virudhunagar,,false,false
 route_19,19,4,1,bp_19_by_pass;bp_19_subway;bp_19_tvs,,thoothukudi_tirunelveli,,false,false
 route_20,20,2,0,bp_20_apc_college;bp_20_new_bus_stand,,thoothukudi_tirunelveli,,false,false
 route_21,21,11,0,bp_21_villichery_kayathar;bp_21_annapoorna;bp_21_chathirapatti;bp_21_court;bp_21_gangai_kondan;bp_21_kavery_hospital;bp_21_palay_market;bp_21_ram_popular;bp_21_samathanapuram;bp_21_shanthi_nagar;bp_21_villichery_tirunelveli,,thoothukudi_tirunelveli,,false,false
@@ -37,5 +37,5 @@ route_lap-7,LAP-7,4,0,bp_lap-7_ottapidaram;bp_lap-7_puthiyamputhur;bp_lap-7_kuru
 route_lap-8,LAP-8,15,1,bp_lap-8_annai_therasa_nagar_kovilpatti;bp_lap-8_eb_colony;bp_lap-8_salaiputhur;bp_lap-8_annai_therasa_nagar_manthithoppu;bp_lap-8_annamalai_nagar;bp_lap-8_balaji_nagar;bp_lap-8_bombay_sweets;bp_lap-8_brindha_supermarket;bp_lap-8_brindhavan_school;bp_lap-8_kamaraj_nagar;bp_lap-8_liberty;bp_lap-8_punitha_ohm;bp_lap-8_velsmahal;bp_lap-8_pasuvanthanai,,thoothukudi,,false,false
 route_lap-10,LAP-10,2,1,bp_lap-10_lingampatti,,thoothukudi_tirunelveli,,false,false
 route_lap-11,LAP-11,9,0,bp_lap-11_gvn_college;bp_lap-11_illayarasanenthal;bp_lap-11_lpl_park;bp_lap-11_new_bus_stand;bp_lap-11_old_appanery;bp_lap-11_radhakrisnan_nagar;bp_lap-11_sai_nagar;bp_lap-11_sai_ram_nagar;bp_lap-11_sri_sairam_nagar,,thoothukudi_tirunelveli,,false,false
-route_lap-12,LAP-12,9,0,bp_lap-12_collector_office;bp_lap-12_padanthal_bypass;bp_lap-12_govt_hospital;bp_lap-12_karumathi_madam;bp_lap-12_naduvapatti;bp_lap-12_post_office;bp_lap-12_r_r_nagar;bp_lap-12_r_r_nagar_avudaiyapuram_gate;bp_lap-12_soolakarai,,thoothukudi_virudhunagar,,false,false
+route_lap-12,LAP-12,9,1,bp_lap-12_padanthal_bypass;bp_lap-12_govt_hospital;bp_lap-12_karumathi_madam;bp_lap-12_naduvapatti;bp_lap-12_post_office;bp_lap-12_r_r_nagar;bp_lap-12_r_r_nagar_avudaiyapuram_gate;bp_lap-12_soolakarai,,thoothukudi_virudhunagar,,false,false
 route_lap-13,LAP-13,0,0,,,thoothukudi_tirunelveli,,false,false
