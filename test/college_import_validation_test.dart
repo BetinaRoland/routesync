@@ -100,6 +100,25 @@ void main() {
       },
     );
 
+    test('roster rows without an email are accepted', () {
+      final row = studentRow('S9')..remove('email');
+      final result = validateCollegeImport(
+        busRows: const [],
+        studentRows: [row, studentRow('S8')..remove('email')],
+        existingBuses: buses,
+        existingStudents: const {},
+        authenticatedUsers: const {},
+        routes: routes,
+        boardingPoints: points,
+        drivers: drivers,
+        activeAllocationCounts: const {},
+        duplicatePolicy: 'skip',
+      );
+
+      expect(result.studentsToWrite, hasLength(2));
+      expect(result.errors.where((e) => e['warning'] != true), isEmpty);
+    });
+
     test(
       'does not partially allocate a group that would exceed bus capacity',
       () {

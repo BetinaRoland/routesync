@@ -236,7 +236,6 @@ CollegeImportPreview validateCollegeImport({
     if (registerNumber.isEmpty ||
         name.isEmpty ||
         department.isEmpty ||
-        email.isEmpty ||
         text('academicYear').isEmpty) {
       issue('Required roster fields are missing.');
       continue;
@@ -252,7 +251,8 @@ CollegeImportPreview validateCollegeImport({
       issue('Register number cannot form a valid student ID.');
       continue;
     }
-    if (!RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$').hasMatch(email)) {
+    if (email.isNotEmpty &&
+        !RegExp(r'^[^@\s]+@[^@\s]+\.[^@\s]+$').hasMatch(email)) {
       issue('Email address is invalid.');
       continue;
     }
@@ -268,7 +268,7 @@ CollegeImportPreview validateCollegeImport({
       issue('Duplicate student ID in CSV.');
       continue;
     }
-    if (!seenEmails.add(email)) {
+    if (email.isNotEmpty && !seenEmails.add(email)) {
       issue('Duplicate email address in CSV.');
       continue;
     }
@@ -286,7 +286,8 @@ CollegeImportPreview validateCollegeImport({
     }
     String? oldEmailOwner;
     for (final entry in existingStudents.entries) {
-      if (entry.key != id &&
+      if (email.isNotEmpty &&
+          entry.key != id &&
           '${entry.value['email'] ?? ''}'.toLowerCase() == email) {
         oldEmailOwner = entry.key;
         break;

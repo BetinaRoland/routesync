@@ -1,0 +1,41 @@
+route_id,route_name,bus_number,corridor,stop_count,region_id,region_source,operational_status
+route_1,Thoothukudi - Tirunelveli - Bus 1,1,Thoothukudi - Tirunelveli,10,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_2,Thoothukudi - Tirunelveli - Bus 2,2,Thoothukudi - Tirunelveli,5,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_3,Thoothukudi - Tenkasi - Bus 3,3,Thoothukudi - Tenkasi,15,thoothukudi_tenkasi,derived_from_supplied_route_name,inactive
+route_7,Thoothukudi - Tirunelveli - Bus 7,7,Thoothukudi - Tirunelveli,5,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_8,Thoothukudi - Virudhunagar - Bus 8,8,Thoothukudi - Virudhunagar,10,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_9,Thoothukudi - Tirunelveli - Bus 9,9,Thoothukudi - Tirunelveli,12,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_10,Thoothukudi - Virudhunagar - Bus 10,10,Thoothukudi - Virudhunagar,0,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_11,Thoothukudi - Virudhunagar - Bus 11,11,Thoothukudi - Virudhunagar,0,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_12,Thoothukudi - Tirunelveli - Bus 12,12,Thoothukudi - Tirunelveli,8,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_13,Thoothukudi - Tirunelveli - Bus 13,13,Thoothukudi - Tirunelveli,9,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_14,Thoothukudi - Tirunelveli - Bus 14,14,Thoothukudi - Tirunelveli,10,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_15,Thoothukudi - Virudhunagar - Bus 15,15,Thoothukudi - Virudhunagar,14,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_16,Thoothukudi - Virudhunagar - Bus 16,16,Thoothukudi - Virudhunagar,4,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_17,Thoothukudi - Tirunelveli - Bus 17,17,Thoothukudi - Tirunelveli,8,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_18,Thoothukudi - Virudhunagar - Bus 18,18,Thoothukudi - Virudhunagar,7,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_19,Thoothukudi - Tirunelveli - Bus 19,19,Thoothukudi - Tirunelveli,4,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_20,Thoothukudi - Tirunelveli - Bus 20,20,Thoothukudi - Tirunelveli,2,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_21,Thoothukudi - Tirunelveli - Bus 21,21,Thoothukudi - Tirunelveli,11,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_22,Thoothukudi - Tirunelveli - Bus 22,22,Thoothukudi - Tirunelveli,3,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_23,Thoothukudi - Tirunelveli - Bus 23,23,Thoothukudi - Tirunelveli,9,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_24,Thoothukudi - Tirunelveli - Bus 24,24,Thoothukudi - Tirunelveli,7,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_25,Thoothukudi - Tirunelveli - Bus 25,25,Thoothukudi - Tirunelveli,8,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_26,Thoothukudi - Tirunelveli - Bus 26,26,Thoothukudi - Tirunelveli,0,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_27,Thoothukudi - Virudhunagar - Bus 27,27,Thoothukudi - Virudhunagar,16,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_28,Thoothukudi - Tirunelveli - Bus 28,28,Thoothukudi - Tirunelveli,8,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_29,Thoothukudi - Tirunelveli - Bus 29,29,Thoothukudi - Tirunelveli,9,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_30,Thoothukudi - Tirunelveli - Kanyakumari - Bus 30,30,Thoothukudi - Tirunelveli - Kanyakumari,5,thoothukudi_tirunelveli_kanyakumari,derived_from_supplied_route_name,inactive
+route_31,Thoothukudi - Virudhunagar - Bus 31,31,Thoothukudi - Virudhunagar,8,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_lap-1,Thoothukudi - Tirunelveli - Bus LAP-1,LAP-1,Thoothukudi - Tirunelveli,0,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_lap-2,Thoothukudi - Virudhunagar - Bus LAP-2,LAP-2,Thoothukudi - Virudhunagar,0,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_lap-3,Thoothukudi - Virudhunagar - Bus LAP-3,LAP-3,Thoothukudi - Virudhunagar,0,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_lap-4,Thoothukudi - Tirunelveli - Bus LAP-4,LAP-4,Thoothukudi - Tirunelveli,19,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_lap-5,Thoothukudi - Tenkasi - Bus LAP-5,LAP-5,Thoothukudi - Tenkasi,13,thoothukudi_tenkasi,derived_from_supplied_route_name,inactive
+route_lap-6,Thoothukudi - Virudhunagar - Bus LAP-6,LAP-6,Thoothukudi - Virudhunagar,6,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_lap-7,Thoothukudi - Tirunelveli - Bus LAP-7,LAP-7,Thoothukudi - Tirunelveli,4,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_lap-8,Thoothukudi - Bus LAP-8,LAP-8,Thoothukudi,15,thoothukudi,derived_from_supplied_route_name,inactive
+route_lap-10,Thoothukudi - Tirunelveli - Bus LAP-10,LAP-10,Thoothukudi - Tirunelveli,2,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_lap-11,Thoothukudi - Tirunelveli - Bus LAP-11,LAP-11,Thoothukudi - Tirunelveli,9,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive
+route_lap-12,Thoothukudi - Virudhunagar - Bus LAP-12,LAP-12,Thoothukudi - Virudhunagar,9,thoothukudi_virudhunagar,derived_from_supplied_route_name,inactive
+route_lap-13,Thoothukudi - Tirunelveli - Bus LAP-13,LAP-13,Thoothukudi - Tirunelveli,0,thoothukudi_tirunelveli,derived_from_supplied_route_name,inactive

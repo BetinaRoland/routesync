@@ -1,0 +1,62 @@
+{
+  "buses": 40,
+  "routes": 40,
+  "route_stops": 284,
+  "boarding_points": 284,
+  "test_boarding_points": [
+    "bp_20_new_bus_stand",
+    "bp_22_new_bus_stand",
+    "bp_8_new_bus_stand"
+  ],
+  "stop_sequence_supplied": false,
+  "regions_derived_from_route_names": [
+    "thoothukudi",
+    "thoothukudi_tenkasi",
+    "thoothukudi_tirunelveli",
+    "thoothukudi_tirunelveli_kanyakumari",
+    "thoothukudi_virudhunagar"
+  ],
+  "students": 1352,
+  "proposable": 962,
+  "blocked_test_boarding_point": 50,
+  "blocked_over_capacity_group": 340,
+  "blocked_both": 0,
+  "over_capacity_groups": {
+    "12": {
+      "capacity": 60,
+      "rostered": 62,
+      "excluded_no_roll": 1
+    },
+    "13": {
+      "capacity": 60,
+      "rostered": 78,
+      "excluded_no_roll": 0
+    },
+    "19": {
+      "capacity": 60,
+      "rostered": 76,
+      "excluded_no_roll": 1
+    },
+    "3": {
+      "capacity": 55,
+      "rostered": 62,
+      "excluded_no_roll": 0
+    },
+    "LAP-4": {
+      "capacity": 60,
+      "rostered": 62,
+      "excluded_no_roll": 1
+    }
+  },
+  "excluded_no_roll": 17,
+  "buses_without_students": [
+    "10",
+    "11",
+    "26",
+    "LAP-1",
+    "LAP-13",
+    "LAP-2",
+    "LAP-3"
+  ],
+  "buses_without_default_driver": 40
+}

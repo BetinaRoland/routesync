@@ -180,9 +180,13 @@ class DriversPage extends StatelessWidget {
   Future<void> _add(BuildContext context) async {
     final r = await formDialog(context, 'Add driver', const [
       F('name', 'Full name'),
-      F('email', 'Email'),
-      F('password', 'Temporary password (8+ characters)', obscure: true),
-      F('contact', 'Phone number'),
+      F('email', 'Login email (optional - leave empty for no login)'),
+      F(
+        'password',
+        'Temporary password (only if creating a login, 8+ characters)',
+        obscure: true,
+      ),
+      F('contact', 'Phone number (optional)'),
       F('regions', 'Permitted regions (comma separated, optional)'),
     ]);
     if (r == null || !context.mounted) return;
@@ -198,7 +202,23 @@ class DriversPage extends StatelessWidget {
             .where((e) => e.isNotEmpty)
             .toList(),
       });
-      return 'Driver account created.';
+      return r['email']!.trim().isEmpty
+          ? 'Driver saved without a login.'
+          : 'Driver account created.';
+    });
+  }
+
+  Future<void> _link(BuildContext context, String driverId) async {
+    final r = await formDialog(context, 'Link driver login', const [
+      F('email', 'Email of the existing driver login'),
+    ]);
+    if (r == null || !context.mounted) return;
+    await runAction(context, () async {
+      await Api.call('linkDriverAccount', {
+        'driverId': driverId,
+        'email': r['email'],
+      });
+      return 'Login linked to this driver.';
     });
   }
 
@@ -220,6 +240,12 @@ class DriversPage extends StatelessWidget {
             '${x['contact']}   ${x['assignedBusId'] == null ? 'Not assigned' : 'Bus ${x['assignedBusId']}'}\nRegions: ${(x['permittedRegionIds'] as List?)?.join(', ') ?? 'any'}',
           ),
           isThreeLine: true,
+          trailing: x['authUid'] == null
+              ? TextButton(
+                  onPressed: () => _link(c, d.id),
+                  child: const Text('Link login'),
+                )
+              : const Icon(Icons.check_circle, size: 18),
         );
       },
     ),

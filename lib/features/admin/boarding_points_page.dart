@@ -467,6 +467,14 @@ class _BoardingPointsPageState extends State<BoardingPointsPage> {
               '${point['roadDistanceKm'] is num ? ' · ${point['roadDistanceKm']} km by road' : ''}'
               '${lat is num && lng is num ? ' · ${lat.toStringAsFixed(5)}, ${lng.toStringAsFixed(5)}' : ''}',
             ),
+            if (point['isTestData'] == true)
+              const Text('Test data - not for production use')
+            else if (point['collegeConfirmationStatus'] != null)
+              Text(
+                '${point['coordinateDerived'] == true ? 'Coordinate derived from map data (${point['coordinateConfidence'] ?? 'unknown'} confidence)' : 'No derived coordinate'}'
+                ' · College confirmation: ${point['collegeConfirmationStatus']}'
+                ' · Approval: ${point['approvalStatus'] ?? 'pending'}',
+              ),
             if (needsReview)
               Text(
                 'Student assignments need review (${point['reviewAffectedStudentCount'] ?? 0} affected)',

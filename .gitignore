@@ -38,3 +38,16 @@ build/
 *.jks
 *.keystore
 key.properties
+
+# Student personal data is generated locally by tools/prepare_college_data.py and never committed
+data/import_ready/students_roster.csv
+data/import_ready/student_mappings.csv
+data/import_ready/REVIEW_*.csv
+data/source/
+data/private/
+data/import_runs/
+data/geo_cache/
+tools/seed_users.local.json
+tools/node_modules/
+__pycache__/
+*.pyc

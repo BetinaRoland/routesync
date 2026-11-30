@@ -11,12 +11,8 @@
 const admin = require('firebase-admin');
 admin.initializeApp({ databaseURL: process.env.DATABASE_URL });
 
-const USERS = [
-  { email: 'redacted@example.invalid', role: 'superAdmin', name: 'Super Admin' },
-  { email: 'redacted@example.invalid', role: 'routeAdmin', name: 'Route Admin' },
-  { email: 'redacted@example.invalid', role: 'student', name: 'Betina Roland' },
-  { email: 'redacted@example.invalid', role: 'driver', name: 'Bello Kyo' },
-];
+// Personal addresses are kept out of the repository: copy seed_users.example.json to seed_users.local.json (git-ignored) and edit it.
+const USERS = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, 'seed_users.local.json'), 'utf8'));
 
 const valid = (e) => /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(e) && !e.includes('CHECK');
 const db = admin.firestore();

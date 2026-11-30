@@ -1,5 +1,20 @@
 # RouteSync change log
 
+## Staged college import, derived coordinates, privacy (latest)
+- Importer rewritten as stages (validate, merge map data, check relationships, read Firebase, compare, preview, write inactive, verify, activate) with a manifest, source hashes, resume and `create()`-only writes. `--drivers` validates assignments (bus exists, region permitted, one active bus per driver, no silent replacement, history kept). Allocations are proposals first and are activated separately; over-capacity buses get none.
+- `tools/geocode_boarding_points.js` derives coordinates (Nominatim), road distance and route geometry (OSRM) with provenance, confidence, duplicate and plausibility checks. It must be run on a computer with internet access.
+- Boarding points now carry separate import, lookup, confidence, college-confirmation, approval and operational fields. Imported records are never approved or active automatically.
+- Drivers: assignment history collection (append-only rule). Boarding point list shows derived vs confirmed coordinates.
+- Student data moved out of tracked files (`data/private/`). Personal emails moved out of `tools/seed_users.js`. See `docs/PRIVACY_REMEDIATION.md` and `docs/COLLEGE_IMPORT_GUIDE.md`.
+
+## College data load and driver profiles (latest)
+- `tools/prepare_college_data.py` builds import-ready buses, routes, route stops, boarding points, student roster and mappings from the college files. `tools/import_college_data.js` previews, validates and (only with `--commit`) loads them; also `--drivers` and `--link-riders`.
+- Student roster import no longer requires an email (college data has none). Invites are created only when an email is present.
+- Drivers can be saved without email, password or login (`createDriver`). `linkDriverAccount` lets an administrator connect a profile to an existing driver login. `assignDriver` no longer assumes the profile id is a login uid.
+- Bus-master rows in the college import are Super Admin only.
+- `firestore.rules`: drivers can read a profile linked by `authUid`; students can read their imported allocation through their student record. **Not deployed.**
+- Tests: roster rows without email.
+
 ## UI/UX redesign: navy, royal blue and pastel (latest)
 Visual and navigation changes only. No service, Firebase, rules, data-structure or permission changes (`lib/services/`, the three rules files, `firebase.json` and `pubspec.lock` are untouched). Everything shown is read from Firestore or the live location feed; nothing is placeholder data.
 

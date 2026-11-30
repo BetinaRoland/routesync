@@ -1,0 +1,285 @@
+boarding_point_id,name,place,bus_number,students,latitude,longitude,import_status,geo_lookup_status,coordinate_confidence,college_confirmation_status,approval_status,operational_status,data_status
+bp_14_duraiyur,DURAIYUR,DURAIYUR,14,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_bus_stand,BUS STAND,KALUGUMALAI,LAP-5,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-6_av_school,AV SCHOOL,KOVILPATTI,LAP-6,16,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_18_nadar_school,NADAR SCHOOL,KOVILPATTI,18,39,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_12_state_bank_colony,STATE BANK COLONY,KOVILPATTI,12,22,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_annai_therasa_nagar_manthithoppu,ANNAI THERASA NAGAR,MANTHITHOPPU,LAP-8,14,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_thiruvenkadam_bus_stand,THIRUVENKADAM BUS STAND,RAJAPALAYAM,27,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_assembly_lodge,ASSEMBLY LODGE,SANKARANKOVIL,29,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_valli_mill,VALLI MILL,SATTUR,15,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_3rd_mile,3RD MILE,THOOTHUKUDI,3,11,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_22_d_mart,D MART,THOOTHUKUDI,22,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_eppothumvendran,EPPOTHUMVENDRAN,THOOTHUKUDI,3,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_a1_parota_stall,A1 PAROTA STALL,TIRUNELVELI,1,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_7_amma_mess,AMMA MESS,TIRUNELVELI,7,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_annapoorna,ANNAPOORNA,TIRUNELVELI,21,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_17_kalanai_school,KALANAI SCHOOL,TIRUNELVELI,17,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_25_kodeswar_nagar,KODESWAR NAGAR,TIRUNELVELI,25,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_25_municipality,MUNICIPALITY,TIRUNELVELI,25,13,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_palay_market,PALAY MARKET,TIRUNELVELI,21,15,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_rahmath_nagar,RAHMATH NAGAR,TIRUNELVELI,9,18,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_28_reliance_signal,RELIANCE SIGNAL,TIRUNELVELI,28,13,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_samathanapuram,SAMATHANAPURAM,TIRUNELVELI,21,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_sankar_nagar,SANKAR NAGAR,TIRUNELVELI,23,26,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_7_santhi_maritha_ammankovil,SANTHI MARITHA AMMANKOVIL,TIRUNELVELI,7,12,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_17_valukodai,VALUKODAI,TIRUNELVELI,17,10,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_vm_chathiram,VM CHATHIRAM,TIRUNELVELI,13,27,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_theater_stop,THEATER STOP,VILATHIKULAM,LAP-4,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_karumathi_madam,KARUMATHI MADAM,VIRUDHUNAGAR,LAP-12,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_31_mela_karanthai,MELA KARANTHAI,ARUPPUKOTTAI,31,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_ilampoovanam,ILAMPOOVANAM,ETTAYAPURAM,LAP-4,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_keela_vasal,KEELA VASAL,ETTAYAPURAM,LAP-4,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_kalugumalai,KALUGUMALAI,KALUGUMALAI,LAP-5,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_nalatinputhur,NALATINPUTHUR,KALUGUMALAI,LAP-5,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_bus_stand,BUS STAND,KAYATHAR,9,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_19_bus_stand,BUS STAND,KOVILPATTI,19,22,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_19_by_pass,BY PASS,KOVILPATTI,19,41,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-6_honda_showroom,HONDA SHOWROOM,KOVILPATTI,LAP-6,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_12_original_compound,ORIGINAL COMPOUND,KOVILPATTI,12,10,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_subhanagar_kovil,SUBHANAGAR KOVIL,KOVILPATTI,27,10,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_sevelkulam,SEVELKULAM,SANKARANKOVIL,29,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_k_r_mill,K.R.MILL,SATTUR,15,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_16_bus_stand,BUS STAND,SIVAKASI,16,17,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_chathiram,CHATHIRAM,THOOTHUKUDI,8,21,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_20_new_bus_stand,NEW BUS STAND,THOOTHUKUDI,20,48,,,imported,not_run,none,unconfirmed,pending,inactive,TEST_DATA
+bp_8_spic_nagar,SPIC NAGAR,THOOTHUKUDI,8,10,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_annai_kalyana_mandapam,ANNAI KALYANA MANDAPAM,TIRUNELVELI,1,9,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_25_rotikadai,ROTIKADAI,TIRUNELVELI,25,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_thiyagaraja_nagr_eb,THIYAGARAJA NAGR EB,TIRUNELVELI,9,17,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_17_thondar_sannathi,THONDAR SANNATHI,TIRUNELVELI,17,15,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_villichery_tirunelveli,VILLICHERY,TIRUNELVELI,21,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_kumaragiri_vilathikulam,KUMARAGIRI,VILATHIKULAM,LAP-4,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_john_born_duraiyur,JOHN BORN,DURAIYUR,14,16,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_ettayapuram_bustand,ETTAYAPURAM BUSTAND,ETTAYAPURAM,LAP-4,11,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_kalugasalapuram,KALUGASALAPURAM,ETTAYAPURAM,LAP-4,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_lpl_park,LPL PARK,ILLAYARASANENTHAL,LAP-11,12,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_villichery_kayathar,VILLICHERY,KAYATHAR,21,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_24_arun_bakkery,ARUN BAKKERY,KOVILPATTI,24,10,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_12_chinthamani_nagar,CHINTHAMANI NAGAR,KOVILPATTI,12,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_24_new_road_railway_station,NEW ROAD RAILWAY STATION,KOVILPATTI,24,15,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_salaiputhur,SALAIPUTHUR,KOVILPATTI,LAP-8,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_kamaraj_nagar,KAMARAJ NAGAR,MANTHITHOPPU,LAP-8,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-7_pasuvanthanai,PASUVANTHANAI,PUTHIYAMPUTHUR,LAP-7,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_30_anna_nagar,ANNA NAGAR,THOOTHUKUDI,30,17,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_pallivasal,PALLIVASAL,THOOTHUKUDI,3,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_krishna_hospital,KRISHNA HOSPITAL,TIRUNELVELI,9,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_ktc_nagar,KTC NAGAR,TIRUNELVELI,13,30,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_28_new_bus_stand,NEW BUS STAND,TIRUNELVELI,28,14,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_ram_popular,RAM POPULAR,TIRUNELVELI,21,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_bus_stand_vk,BUS STAND VK,VILATHIKULAM,LAP-4,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_gvn_college,GVN COLLEGE,ILLAYARASANENTHAL,LAP-11,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_kayathar_bustand,KAYATHAR BUSTAND,KAYATHAR,9,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_12_rto_office,RTO OFFICE,KOVILPATTI,12,12,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_new_bus_stand_rajapalayam,NEW BUS STAND,RAJAPALAYAM,27,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_shanthi_clinic,SHANTHI CLINIC,SANKARANKOVIL,29,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_water_tank,WATER TANK,SANKARANKOVIL,29,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_police_station,POLICE STATION,SATTUR,15,8,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_30_ktc_nagar,KTC NAGAR,THOOTHUKUDI,30,15,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_mela_arasaradi,MELA ARASARADI,THOOTHUKUDI,3,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_miller_puram,MILLER PURAM,THOOTHUKUDI,3,9,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_bharathi_nagar,BHARATHI NAGAR,TIRUNELVELI,1,12,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_sevai_illam,SEVAI ILLAM,TIRUNELVELI,9,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_vaikal_palam,VAIKAL PALAM,TIRUNELVELI,23,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_duraisamypuram,DURAISAMYPURAM,DURAIYUR,14,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_31_theppakulam,THEPPAKULAM,ETTAYAPURAM,31,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_kalavasal,KALAVASAL,KALUGUMALAI,LAP-5,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_m_duraisamypuram,M.DURAISAMYPURAM,KALUGUMALAI,LAP-5,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_pillayar_kovil,PILLAYAR KOVIL,KALUGUMALAI,LAP-5,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_john_born_kovilpatti,JOHN BORN,KOVILPATTI,14,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-6_mangala_vinayagar_kovil,MANGALA VINAYAGAR KOVIL,KOVILPATTI,LAP-6,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-6_sipcot,SIPCOT,KOVILPATTI,LAP-6,8,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_19_subway,SUBWAY,KOVILPATTI,19,8,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_anbunagar_water_tank,ANBUNAGAR WATER TANK,TIRUNELVELI,1,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_17_katchi_mandapam,KATCHI MANDAPAM,TIRUNELVELI,17,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_28_kuruchi,KURUCHI,TIRUNELVELI,28,15,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_new_colony_thathanoothu,NEW COLONY(THATHANOOTHU),TIRUNELVELI,23,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_kumaragiri_ettayapuram,KUMARAGIRI,ETTAYAPURAM,LAP-4,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_subha_nagar_illayarasanenthal,SUBHA NAGAR,ILLAYARASANENTHAL,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_eb_colony,EB COLONY,KOVILPATTI,LAP-8,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_velsmahal,VELSMAHAL,MANTHITHOPPU,LAP-8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_subha_nagar_rajapalayam,SUBHA NAGAR,RAJAPALAYAM,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_30_vvd_signal,VVD SIGNAL,THOOTHUKUDI,30,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_court,COURT,TIRUNELVELI,21,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_7_junction,JUNCTION,TIRUNELVELI,7,8,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_28_thachanallur_byepass,THACHANALLUR BYEPASS,TIRUNELVELI,28,10,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,LAP-12,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_r_r_nagar,R.R.NAGAR,VIRUDHUNAGAR,LAP-12,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_soolakarai,SOOLAKARAI,VIRUDHUNAGAR,LAP-12,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_31_new_bus_stand,NEW BUS STAND,ARUPPUKOTTAI,31,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_essar_bulk,ESSAR BULK,DURAIYUR,14,8,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_pandavarmangalam,PANDAVARMANGALAM,DURAIYUR,14,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_kansapuram,KANSAPURAM,ETTAYAPURAM,LAP-4,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_mudukkumeendanpatti,MUDUKKUMEENDANPATTI,KALUGUMALAI,LAP-5,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_12_ravikumar_water,RAVIKUMAR WATER,KOVILPATTI,12,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_sipcot,SIPCOT,KOVILPATTI,LAP-4,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_19_tvs,TVS,KOVILPATTI,19,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_brindhavan_school,BRINDHAVAN SCHOOL,MANTHITHOPPU,LAP-8,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-7_kuruvinatham,KURUVINATHAM,PUTHIYAMPUTHUR,LAP-7,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_sippiparai,SIPPIPARAI,RAJAPALAYAM,27,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_fire_service,FIRE SERVICE,SATTUR,15,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_cholapuram,CHOLAPURAM,THOOTHUKUDI,3,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_kamarajar_college,KAMARAJAR COLLEGE,THOOTHUKUDI,3,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_savalaperi,SAVALAPERI,TIRUNELVELI,23,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_thevar_silai,THEVAR SILAI,ETTAYAPURAM,LAP-4,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_22_arun_bakkery,ARUN BAKKERY,KOVILPATTI,22,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-6_meena_hotel,MEENA HOTEL,KOVILPATTI,LAP-6,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_bus_stand,BUS STAND,SANKARANKOVIL,29,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_railway_gate,RAILWAY GATE,SANKARANKOVIL,29,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_bus_stand,BUS STAND,SATTUR,15,11,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_sadayampatti,SADAYAMPATTI,SATTUR,15,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_vms_kalyana_mandapam,VMS KALYANA MANDAPAM,TIRUNELVELI,13,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_illayarasanenthal,ILLAYARASANENTHAL,ILLAYARASANENTHAL,LAP-11,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-10_kadalaiyur,KADALAIYUR,KADALAIYUR,LAP-10,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_2_villichery,VILLICHERY,KAYATHAR,2,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_24_police_quarters,POLICE QUARTERS,KOVILPATTI,24,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_24_raj_mahal,RAJ MAHAL,KOVILPATTI,24,9,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-6_veterinary_hospital,VETERINARY HOSPITAL,KOVILPATTI,LAP-6,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_annamalai_nagar,ANNAMALAI NAGAR,MANTHITHOPPU,LAP-8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_bombay_sweets,BOMBAY SWEETS,MANTHITHOPPU,LAP-8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_manthithoppu,MANTHITHOPPU,MANTHITHOPPU,LAP-8,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_pasuvanthanai,PASUVANTHANAI,PUTHIYAMPUTHUR,LAP-8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_old_busstand,OLD BUSSTAND,RAJAPALAYAM,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_bryant_nagar,BRYANT NAGAR,THOOTHUKUDI,3,9,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_old_harber_srm_hotel,OLD HARBER(SRM HOTEL),THOOTHUKUDI,8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_17_arunagiri_theater,ARUNAGIRI THEATER,TIRUNELVELI,17,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_jeba_garden,JEBA GARDEN,TIRUNELVELI,1,17,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_maharaja_nagar_uzhavar_santhai,MAHARAJA NAGAR(UZHAVAR SANTHAI),TIRUNELVELI,9,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_25_mdt_college,MDT COLLEGE,TIRUNELVELI,25,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_pushpalatha_school,PUSHPALATHA SCHOOL,TIRUNELVELI,1,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_bus_stand,BUS STAND,VILATHIKULAM,LAP-4,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_kamanayakanpatti_duraiyur,KAMANAYAKANPATTI,DURAIYUR,14,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_radhakrisnan_nagar,RADHAKRISNAN NAGAR,ILLAYARASANENTHAL,LAP-11,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_sai_nagar,SAI NAGAR,ILLAYARASANENTHAL,LAP-11,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_24_shanmuga_nagar,SHANMUGA NAGAR,KOVILPATTI,24,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_shanmugatheater,SHANMUGATHEATER,KOVILPATTI,LAP-4,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_balaji_nagar,BALAJI NAGAR,MANTHITHOPPU,LAP-8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_bus_stand,BUS STAND,RAJAPALAYAM,27,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_nakalamuthanpatti,NAKALAMUTHANPATTI,RAJAPALAYAM,27,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_prc_depo,PRC DEPO,SATTUR,15,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_30_4th_railway_gate,4TH RAILWAY GATE,THOOTHUKUDI,30,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_govt_polytechnic,GOVT POLYTECHNIC,THOOTHUKUDI,3,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_keela_eral,KEELA ERAL,THOOTHUKUDI,3,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_25_chekadi,CHEKADI,TIRUNELVELI,25,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_7_ram_theater,RAM THEATER,TIRUNELVELI,7,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_shanthi_nagar,SHANTHI NAGAR,TIRUNELVELI,21,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_17_town,TOWN,TIRUNELVELI,17,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_govt_hospital,GOVT HOSPITAL,VIRUDHUNAGAR,LAP-12,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_new_bus_stand,NEW BUS STAND,ILLAYARASANENTHAL,LAP-11,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-10_lingampatti,LINGAMPATTI,KADALAIYUR,LAP-10,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_kovil_vasal,KOVIL VASAL,KALUGUMALAI,LAP-5,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_24_padma_hospital,PADMA HOSPITAL,KOVILPATTI,24,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_punitha_ohm,PUNITHA OHM,MANTHITHOPPU,LAP-8,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_thanthi_office,THANTHI OFFICE,THOOTHUKUDI,8,8,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_17_ganesh_theatre,GANESH THEATRE,TIRUNELVELI,17,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_lakshmi_mahal,LAKSHMI MAHAL,TIRUNELVELI,13,8,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_palay_bus_stand,PALAY BUS STAND,TIRUNELVELI,23,9,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_25_pettai_iti,PETTAI(ITI),TIRUNELVELI,25,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_shanmugavel_nagar,SHANMUGAVEL NAGAR,ETTAYAPURAM,LAP-4,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_vanaramutti,VANARAMUTTI,KALUGUMALAI,LAP-5,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_12_loyal_mill_colony,LOYAL MILL COLONY,KOVILPATTI,12,7,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_new_bus_stand_kovilpatti,NEW BUS STAND,KOVILPATTI,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_thitankulam,THITANKULAM,KOVILPATTI,LAP-4,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-7_ottapidaram,OTTAPIDARAM,PUTHIYAMPUTHUR,LAP-7,6,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_venkatachalapuram,VENKATACHALAPURAM,SATTUR,15,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_7_chennai_silks,CHENNAI SILKS,TIRUNELVELI,7,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_thiyagaraja_nagr,THIYAGARAJA NAGR,TIRUNELVELI,13,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_28_xavier_colony,XAVIER COLONY,TIRUNELVELI,28,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_18_library,LIBRARY,VIRUDHUNAGAR,18,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_old_appanery,OLD APPANERY,ILLAYARASANENTHAL,LAP-11,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_sai_ram_nagar,SAI RAM NAGAR,ILLAYARASANENTHAL,LAP-11,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_2_idaiseval_chathirapatti,IDAISEVAL(CHATHIRAPATTI),KAYATHAR,2,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_12_karuppasamy_hospital,KARUPPASAMY HOSPITAL,KOVILPATTI,12,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_24_market,MARKET,KOVILPATTI,24,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_liberty,LIBERTY,MANTHITHOPPU,LAP-8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_mukoottumalai,MUKOOTTUMALAI,RAJAPALAYAM,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_new_bus_stand,NEW BUS STAND,SANKARANKOVIL,29,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_padanthal_bypass,PADANTHAL BYPASS,SATTUR,15,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_20_apc_college,APC COLLEGE,THOOTHUKUDI,20,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_camp_i,CAMP-I,THOOTHUKUDI,8,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_chidhambara_nagar,CHIDHAMBARA NAGAR,THOOTHUKUDI,3,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_30_chinnadurai_co,CHINNADURAI&CO,THOOTHUKUDI,30,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_madathur_by_pass_bridge,MADATHUR BY PASS BRIDGE,THOOTHUKUDI,3,5,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_krishna_hospital,KRISHNA HOSPITAL,TIRUNELVELI,13,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_sudalai_kovil,SUDALAI KOVIL,TIRUNELVELI,1,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_post_office,POST OFFICE,VIRUDHUNAGAR,LAP-12,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_31_k_m_medical,K.M.MEDICAL,ARUPPUKOTTAI,31,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_2_kadambur_road,KADAMBUR ROAD,KAYATHAR,2,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_apple_tree,APPLE TREE,TIRUNELVELI,23,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_idaiseval,IDAISEVAL,TIRUNELVELI,1,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_28_komba_office,KOMBA OFFICE,TIRUNELVELI,28,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_25_police_station,POLICE STATION,TIRUNELVELI,25,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_pottal,POTTAL,TIRUNELVELI,13,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_rajagopalapuram,RAJAGOPALAPURAM,TIRUNELVELI,13,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_31_govt_hospital,GOVT HOSPITAL,ARUPPUKOTTAI,31,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_31_kottur,KOTTUR,ARUPPUKOTTAI,31,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_kalugumalai_pillaiyar_kovil,KALUGUMALAI PILLAIYAR KOVIL,KALUGUMALAI,LAP-5,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_kayathar,KAYATHAR,KAYATHAR,9,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_brindha_supermarket,BRINDHA SUPERMARKET,MANTHITHOPPU,LAP-8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_chathirai_patti,CHATHIRAI PATTI,RAJAPALAYAM,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_kalingapatti,KALINGAPATTI,RAJAPALAYAM,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_padanthal_bypass,PADANTHAL BYPASS,SATTUR,LAP-12,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_kurukkusalai,KURUKKUSALAI,THOOTHUKUDI,3,4,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_gangai_kondan,GANGAI KONDAN,TIRUNELVELI,21,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_kavery_hospital,KAVERY HOSPITAL,TIRUNELVELI,21,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_18_naduvapatti,NADUVAPATTI,VIRUDHUNAGAR,18,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_18_soolakarai,SOOLAKARAI,VIRUDHUNAGAR,18,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_kamanayakanpatti_puthiyamputhur,KAMANAYAKANPATTI,PUTHIYAMPUTHUR,14,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_maiparai,MAIPARAI,RAJAPALAYAM,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_ngo_colony,NGO COLONY,SATTUR,15,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_16_anupankulam,ANUPANKULAM,SIVAKASI,16,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_16_chinnakamanpatti,CHINNAKAMANPATTI,SIVAKASI,16,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_ethilappan_naiyakenpatti,ETHILAPPAN NAIYAKENPATTI,THOOTHUKUDI,3,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_21_chathirapatti,CHATHIRAPATTI,TIRUNELVELI,21,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_18_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,18,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_18_post_office,POST OFFICE,VIRUDHUNAGAR,18,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_2_sivanarayanan_kalyanamandapam,SIVANARAYANAN KALYANAMANDAPAM,KAYATHAR,2,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_28_ganapathi_mill,GANAPATHI MILL,TIRUNELVELI,28,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_13_kirshna_hospital,KIRSHNA HOSPITAL,TIRUNELVELI,13,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_tv_point,TV POINT,TIRUNELVELI,23,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_meenakshi_amman_kovil,MEENAKSHI AMMAN KOVIL,VILATHIKULAM,LAP-4,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_ettayapuram_mela_vasal,ETTAYAPURAM MELA VASAL,ETTAYAPURAM,LAP-4,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_police_station,POLICE STATION,KALUGUMALAI,LAP-5,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_kpn_travels,KPN TRAVELS,TIRUNELVELI,23,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_25_paraiyadi,PARAIYADI,TIRUNELVELI,25,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_kalankaraipatti,KALANKARAIPATTI,KALUGUMALAI,LAP-5,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_suryamahal,SURYAMAHAL,KAYATHAR,9,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_12_meena_hotel,MEENA HOTEL,KOVILPATTI,12,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_sankarankovil,SANKARANKOVIL,SANKARANKOVIL,29,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_uppathur,UPPATHUR,SATTUR,15,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_old_harber,OLD HARBER,THOOTHUKUDI,8,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_church,CHURCH,TIRUNELVELI,1,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_sivanthi_patti,SIVANTHI PATTI,DURAIYUR,14,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-5_kalugumalai_mela_gate,KALUGUMALAI MELA GATE,KALUGUMALAI,LAP-5,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_arul_raj_hospital,ARUL RAJ HOSPITAL,THOOTHUKUDI,8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_padarntha_puli,PADARNTHA PULI,VILATHIKULAM,LAP-4,3,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_31_sinthalakarai,SINTHALAKARAI,ARUPPUKOTTAI,31,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-4_municipality,MUNICIPALITY,ETTAYAPURAM,LAP-4,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_2_new_bus_stand,NEW BUS STAND,KAYATHAR,2,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_18_nhss_saravana_stores,NHSS(SARAVANA STORES),KOVILPATTI,18,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_jawahar_maithanam,JAWAHAR MAITHANAM,RAJAPALAYAM,27,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_16_mani_nagar,MANI NAGAR,SIVAKASI,16,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_kirshna_hospital,KIRSHNA HOSPITAL,TIRUNELVELI,9,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_23_shanthi_sweets,SHANTHI SWEETS,TIRUNELVELI,23,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_thiyagaraja_nagr,THIYAGARAJA NAGR,TIRUNELVELI,9,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_17_pothys,POTHYS,TIRUNELVELI,17,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_1_xerox_point,XEROX POINT,TIRUNELVELI,1,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_31_sivan_kovil,SIVAN KOVIL,ARUPPUKOTTAI,31,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_14_kilavipatti,KILAVIPATTI,DURAIYUR,14,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_3_chatram_pallivasal,CHATRAM PALLIVASAL,THOOTHUKUDI,3,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-11_sri_sairam_nagar,SRI SAIRAM NAGAR,ILLAYARASANENTHAL,LAP-11,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_9_kayathar_new_bustand,KAYATHAR NEW BUSTAND,KAYATHAR,9,2,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-7_puthiyamputhur,PUTHIYAMPUTHUR,PUTHIYAMPUTHUR,LAP-7,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_fire_service,FIRE SERVICE,THOOTHUKUDI,8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_29_pillayarkovilstop,PILLAYARKOVILSTOP,KALUGUMALAI,29,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_odaipatti,ODAIPATTI,SATTUR,15,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-8_annai_therasa_nagar_kovilpatti,ANNAI THERASA NAGAR,KOVILPATTI,LAP-8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_madhakovil,MADHAKOVIL,THOOTHUKUDI,8,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_22_new_bus_stand,NEW BUS STAND,THOOTHUKUDI,22,1,,,imported,not_run,none,unconfirmed,pending,inactive,TEST_DATA
+bp_28_thachanallur,THACHANALLUR,TIRUNELVELI,28,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_naduvapatti,NADUVAPATTI,VIRUDHUNAGAR,LAP-12,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_lap-12_r_r_nagar_avudaiyapuram_gate,R.R.NAGAR(AVUDAIYAPURAM GATE),VIRUDHUNAGAR,LAP-12,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_27_naduvapatti,NADUVAPATTI,RAJAPALAYAM,27,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_river_bridge,RIVER BRIDGE,SATTUR,15,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_15_n_subbiahpuram,N.SUBBIAHPURAM,SATTUR,15,1,,,imported,not_run,none,unconfirmed,pending,inactive,SUPPLIED_NAME
+bp_8_new_bus_stand,NEW BUS STAND,THOOTHUKUDI,8,1,,,imported,not_run,none,unconfirmed,pending,inactive,TEST_DATA

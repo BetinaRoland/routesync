@@ -71,7 +71,8 @@ service cloud.firestore {
       allow update: if selfRegistersStudent(id) || isAdmin();
     }
     match /drivers/{id} {
-      allow read: if (signedIn() && id == request.auth.uid) || isAdmin();
+      // A driver profile can exist without a login. Once an administrator links a login, authUid holds its uid.
+      allow read: if (signedIn() && (id == request.auth.uid || resource.data.get('authUid', null) == request.auth.uid)) || isAdmin();
       allow write: if isAdmin();
     }
 
@@ -102,7 +103,10 @@ service cloud.firestore {
 
     // ---- allocation ----
     match /allocations/{id} {
-      allow read: if mine() || isAdmin() || driverOf(resource.data.busId);
+      // Imported allocations have no authUid until the student registers; the student record proves ownership meanwhile.
+      allow read: if mine() || isAdmin() || driverOf(resource.data.busId)
+        || (signedIn() && exists(/databases/$(db)/documents/students/$(resource.data.studentId))
+          && get(/databases/$(db)/documents/students/$(resource.data.studentId)).data.authUid == request.auth.uid);
       allow write: if isAdmin();
     }
     match /changeRequests/{id}  { allow read, write: if isAdmin(); }
@@ -237,6 +241,12 @@ service cloud.firestore {
     match /auditLogs/{id} {
       allow read: if isSuper();
       allow create: if isAdmin();
+    }
+    // Append-only history of who drove which bus and when.
+    match /driverAssignmentHistory/{id} {
+      allow read: if isAdmin();
+      allow create: if isAdmin();
+      allow update, delete: if false;
     }
 
     match /{document=**} { allow read, write: if false; }

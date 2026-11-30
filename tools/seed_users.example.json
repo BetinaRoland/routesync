@@ -1,0 +1,6 @@
+[
+  { "email": "super.admin@example.com", "role": "superAdmin", "name": "Super Admin" },
+  { "email": "route.admin@example.com", "role": "routeAdmin", "name": "Route Admin" },
+  { "email": "student@example.com", "role": "student", "name": "Test Student" },
+  { "email": "driver@example.com", "role": "driver", "name": "Test Driver" }
+]

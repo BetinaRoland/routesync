@@ -19,6 +19,9 @@ Future<M> importCollegeData(M d) async {
   if (busRows.isEmpty && studentRows.isEmpty) {
     fail('Choose at least one buses.csv or students.csv file.');
   }
+  if (busRows.isNotEmpty && actor.role != 'superAdmin') {
+    fail('Only a Super Admin can import the official bus master.');
+  }
   if (busRows.length > 5000 || studentRows.length > 5000) {
     fail('Each CSV must contain no more than 5000 rows.');
   }
@@ -263,29 +266,31 @@ Future<M> importCollegeData(M d) async {
           'createdAt': FieldValue.serverTimestamp(),
         }),
       );
-      studentOps.add(
-        (batch) => batch.set(fs.doc('invites/$hash'), {
-          'inviteId': hash,
-          'studentId': id,
-          'email': data['email'],
-          'name': data['name'],
+      if ('${data['email'] ?? ''}'.isNotEmpty) {
+        studentOps.add(
+          (batch) => batch.set(fs.doc('invites/$hash'), {
+            'inviteId': hash,
+            'studentId': id,
+            'email': data['email'],
+            'name': data['name'],
+            'registerNumber': data['registerNumber'],
+            'departmentId': data['departmentId'],
+            'academicYear': data['academicYear'],
+            'status': 'pending',
+            'expiresAt': Timestamp.fromDate(
+              DateTime.now().add(const Duration(days: 14)),
+            ),
+            'createdAt': FieldValue.serverTimestamp(),
+          }),
+        );
+        invites.add({
           'registerNumber': data['registerNumber'],
-          'departmentId': data['departmentId'],
-          'academicYear': data['academicYear'],
-          'status': 'pending',
-          'expiresAt': Timestamp.fromDate(
-            DateTime.now().add(const Duration(days: 14)),
-          ),
-          'createdAt': FieldValue.serverTimestamp(),
-        }),
-      );
-      invites.add({
-        'registerNumber': data['registerNumber'],
-        'name': data['name'],
-        'email': data['email'],
-        'code': token,
-        'link': base.isEmpty ? null : '$base/register?code=$token',
-      });
+          'name': data['name'],
+          'email': data['email'],
+          'code': token,
+          'link': base.isEmpty ? null : '$base/register?code=$token',
+        });
+      }
     }
   }
 
@@ -1321,8 +1326,31 @@ Future<M> createDriver(M d) async {
   final email = '${d['email'] ?? ''}'.trim().toLowerCase(),
       name = '${d['name'] ?? ''}'.trim(),
       password = '${d['password'] ?? ''}';
-  if (email.isEmpty || name.isEmpty || password.length < 8) {
-    fail('Name, email and a password of at least 8 characters are required.');
+  if (name.isEmpty) fail('Driver name is required.');
+  final withLogin = email.isNotEmpty || password.isNotEmpty;
+  if (withLogin && (email.isEmpty || password.length < 8)) {
+    fail(
+      'To create a login give an email and a password of at least 8 characters, or leave both empty to save the driver without a login.',
+    );
+  }
+  if (!withLogin) {
+    final ref = fs.collection('drivers').doc();
+    await ref.set({
+      'driverId': ref.id,
+      'authUid': null,
+      'name': name,
+      'email': '',
+      'contact': '${d['contact'] ?? ''}'.trim(),
+      'permittedRegionIds': d['permittedRegionIds'] ?? [],
+      'assignedBusId': null,
+      'status': 'active',
+      'loginLinked': false,
+      'createdAt': FieldValue.serverTimestamp(),
+    });
+    await audit(actor, 'createDriverProfile', 'drivers/${ref.id}', null, {
+      'name': name,
+    });
+    return {'driverId': ref.id};
   }
   final uid = await createAuthAccount(email, password);
   await writeAll([
@@ -1351,6 +1379,51 @@ Future<M> createDriver(M d) async {
     'email': email,
   });
   return {'driverId': uid};
+}
+
+/// Connects a driver profile to an existing driver login (matched by the login's email).
+/// The administrator chooses the profile, so a login can never claim a profile on its own.
+Future<M> linkDriverAccount(M d) async {
+  final actor = await need(adminRoles);
+  final driverId = '${d['driverId'] ?? ''}'.trim();
+  final email = '${d['email'] ?? ''}'.trim().toLowerCase();
+  if (driverId.isEmpty || email.isEmpty) {
+    fail('Choose a driver profile and enter the login email.');
+  }
+  final dRef = fs.doc('drivers/$driverId'), driver = (await dRef.get()).data();
+  if (driver == null) fail('Driver profile not found.');
+  if (driver['authUid'] != null && '${driver['authUid']}'.isNotEmpty) {
+    fail('This driver profile is already linked to a login.');
+  }
+  final users = await fs
+      .collection('users')
+      .where('email', isEqualTo: email)
+      .get();
+  if (users.docs.length != 1) fail('No single account found for $email.');
+  final user = users.docs.single;
+  if (user.data()['role'] != 'driver' || user.data()['status'] != 'active') {
+    fail('That account is not an active driver login.');
+  }
+  final taken = await fs
+      .collection('drivers')
+      .where('authUid', isEqualTo: user.id)
+      .get();
+  if (taken.docs.isNotEmpty) fail('That login is already linked to a driver.');
+  final busId = driver['assignedBusId'];
+  await writeAll([
+    (b) => b.update(dRef, {
+      'authUid': user.id,
+      'email': email,
+      'loginLinked': true,
+    }),
+    (b) => b.update(user.reference, {'busId': busId}),
+  ]);
+  if (busId != null) await Mirror.apply(Mirror.writer('$busId', user.id, true));
+  await audit(actor, 'linkDriverAccount', 'drivers/$driverId', null, {
+    'authUid': user.id,
+    'busId': busId,
+  });
+  return {'ok': true};
 }
 
 Future<M> createStaff(M d) async {

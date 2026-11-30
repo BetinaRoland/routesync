@@ -48,6 +48,8 @@ Future<M> runService(String name, M d) {
       return p.removeStudent(d);
     case 'createDriver':
       return p.createDriver(d);
+    case 'linkDriverAccount':
+      return p.linkDriverAccount(d);
     case 'createStaff':
       return p.createStaff(d);
     case 'setAccountDisabled':

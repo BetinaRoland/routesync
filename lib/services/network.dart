@@ -267,6 +267,13 @@ Future<M> assignDriver(M d) async {
   final busRef = fs.doc('buses/$busId'), bus = (await busRef.get()).data();
   if (bus == null) fail('Bus not found.');
   final prev = bus['driverId'] as String?;
+  String? loginOf(String id, Map<String, dynamic>? x) {
+    final v = x != null && x.containsKey('authUid') ? x['authUid'] : id;
+    return v is String && v.isNotEmpty ? v : null;
+  }
+
+  final prevDr = prev == null ? null : (await fs.doc('drivers/$prev').get()).data();
+  final prevLogin = prev == null ? null : loginOf(prev, prevDr);
   Map<String, dynamic>? dr;
   if (driverId != null) {
     dr = (await fs.doc('drivers/$driverId').get()).data();
@@ -280,18 +287,45 @@ Future<M> assignDriver(M d) async {
       fail('Driver is already assigned to bus ${dr['assignedBusId']}.');
     }
   }
+  final newLogin = driverId == null ? null : loginOf(driverId, dr);
   final m = <String, Object?>{}, ops = <void Function(WriteBatch)>[];
   if (prev != null && prev != driverId) {
-    ops.add((b) => b.update(fs.doc('drivers/$prev'), {'assignedBusId': null}));
-    ops.add((b) => b.update(fs.doc('users/$prev'), {'busId': null}));
-    m.addAll(Mirror.writer(busId, prev, false));
+    if (prevDr != null) {
+      ops.add((b) => b.update(fs.doc('drivers/$prev'), {'assignedBusId': null}));
+    }
+    if (prevLogin != null) {
+      ops.add((b) => b.update(fs.doc('users/$prevLogin'), {'busId': null}));
+      m.addAll(Mirror.writer(busId, prevLogin, false));
+    }
+    ops.add(
+      (b) => b.set(fs.collection('driverAssignmentHistory').doc(), {
+        'busId': busId,
+        'driverId': prev,
+        'action': 'unassigned',
+        'actorId': actor.uid,
+        'at': FieldValue.serverTimestamp(),
+        'source': 'app',
+      }),
+    );
   }
   if (driverId != null) {
     ops.add(
       (b) => b.update(fs.doc('drivers/$driverId'), {'assignedBusId': busId}),
     );
-    ops.add((b) => b.update(fs.doc('users/$driverId'), {'busId': busId}));
-    m.addAll(Mirror.writer(busId, driverId, true));
+    if (newLogin != null) {
+      ops.add((b) => b.update(fs.doc('users/$newLogin'), {'busId': busId}));
+      m.addAll(Mirror.writer(busId, newLogin, true));
+    }
+    ops.add(
+      (b) => b.set(fs.collection('driverAssignmentHistory').doc(), {
+        'busId': busId,
+        'driverId': driverId,
+        'action': 'assigned',
+        'actorId': actor.uid,
+        'at': FieldValue.serverTimestamp(),
+        'source': 'app',
+      }),
+    );
   }
   ops.add(
     (b) => b.update(busRef, {
@@ -303,9 +337,9 @@ Future<M> assignDriver(M d) async {
   );
   await writeAll(ops);
   if (m.isNotEmpty) await Mirror.apply(m);
-  if (driverId != null) {
+  if (newLogin != null) {
     await notify(
-      driverId,
+      newLogin,
       'Bus assigned',
       'You are assigned to bus ${bus['busNumber']}. Tap refresh to see it.',
     );
