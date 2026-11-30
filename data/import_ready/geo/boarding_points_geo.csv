@@ -1,0 +1,285 @@
+boarding_point_id,name,place,bus_number,latitude,longitude,geo_lookup_status,coordinate_confidence,coordinate_source,lookup_query,lookup_date,distance_to_place_km,shared_physical_stop,needs_review,notes
+bp_14_duraiyur,DURAIYUR,DURAIYUR,14,,,place_centroid_only,none,openstreetmap_nominatim,DURAIYUR DURAIYUR,2026-11-30,,false,true,"result is the town centre, not this stop"
+bp_lap-5_bus_stand,BUS STAND,KALUGUMALAI,LAP-5,,,implausible,none,openstreetmap_nominatim,"BUS STAND, KALUGUMALAI, Tamil Nadu, India",2026-11-30,,false,true,"81.2 km from ""KALUGUMALAI"""
+bp_lap-6_av_school,AV SCHOOL,KOVILPATTI,LAP-6,,,not_found,none,openstreetmap_nominatim,AV SCHOOL KOVILPATTI,2026-11-30,,false,true,no results
+bp_18_nadar_school,NADAR SCHOOL,KOVILPATTI,18,9.166552,77.876036,found,high,openstreetmap_nominatim,"NADAR SCHOOL, KOVILPATTI, Tamil Nadu, India",2026-11-30,1.29,false,false,name match 100%; 1.3 km from place centre
+bp_12_state_bank_colony,STATE BANK COLONY,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,STATE BANK COLONY KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-8_annai_therasa_nagar_manthithoppu,ANNAI THERASA NAGAR,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,ANNAI THERASA NAGAR MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_27_thiruvenkadam_bus_stand,THIRUVENKADAM BUS STAND,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,THIRUVENKADAM BUS STAND RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_29_assembly_lodge,ASSEMBLY LODGE,SANKARANKOVIL,29,,,not_found,none,openstreetmap_nominatim,ASSEMBLY LODGE SANKARANKOVIL,2026-11-30,,false,true,no results
+bp_15_valli_mill,VALLI MILL,SATTUR,15,,,not_found,none,openstreetmap_nominatim,VALLI MILL SATTUR,2026-11-30,,false,true,no results
+bp_3_3rd_mile,3RD MILE,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,3RD MILE THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_22_d_mart,D MART,THOOTHUKUDI,22,,,not_found,none,openstreetmap_nominatim,D MART THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_3_eppothumvendran,EPPOTHUMVENDRAN,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,EPPOTHUMVENDRAN THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_1_a1_parota_stall,A1 PAROTA STALL,TIRUNELVELI,1,,,not_found,none,openstreetmap_nominatim,A1 PAROTA STALL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_7_amma_mess,AMMA MESS,TIRUNELVELI,7,,,not_found,none,openstreetmap_nominatim,AMMA MESS TIRUNELVELI,2026-11-30,,false,true,no results
+bp_21_annapoorna,ANNAPOORNA,TIRUNELVELI,21,,,not_found,none,openstreetmap_nominatim,ANNAPOORNA TIRUNELVELI,2026-11-30,,false,true,no results
+bp_17_kalanai_school,KALANAI SCHOOL,TIRUNELVELI,17,,,not_found,none,openstreetmap_nominatim,KALANAI SCHOOL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_25_kodeswar_nagar,KODESWAR NAGAR,TIRUNELVELI,25,,,not_found,none,openstreetmap_nominatim,KODESWAR NAGAR TIRUNELVELI,2026-11-30,,false,true,no results
+bp_25_municipality,MUNICIPALITY,TIRUNELVELI,25,,,implausible,none,openstreetmap_nominatim,"MUNICIPALITY, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"20.9 km from ""TIRUNELVELI"""
+bp_21_palay_market,PALAY MARKET,TIRUNELVELI,21,,,implausible,none,openstreetmap_nominatim,"PALAY MARKET, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"26.1 km from ""TIRUNELVELI"""
+bp_9_rahmath_nagar,RAHMATH NAGAR,TIRUNELVELI,9,,,not_found,none,openstreetmap_nominatim,RAHMATH NAGAR TIRUNELVELI,2026-11-30,,false,true,no results
+bp_28_reliance_signal,RELIANCE SIGNAL,TIRUNELVELI,28,,,not_found,none,openstreetmap_nominatim,RELIANCE SIGNAL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_21_samathanapuram,SAMATHANAPURAM,TIRUNELVELI,21,,,implausible,none,openstreetmap_nominatim,"SAMATHANAPURAM, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"26.6 km from ""TIRUNELVELI"""
+bp_23_sankar_nagar,SANKAR NAGAR,TIRUNELVELI,23,,,implausible,none,openstreetmap_nominatim,"SANKAR NAGAR, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"30.8 km from ""TIRUNELVELI"""
+bp_7_santhi_maritha_ammankovil,SANTHI MARITHA AMMANKOVIL,TIRUNELVELI,7,,,not_found,none,openstreetmap_nominatim,SANTHI MARITHA AMMANKOVIL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_17_valukodai,VALUKODAI,TIRUNELVELI,17,,,not_found,none,openstreetmap_nominatim,VALUKODAI TIRUNELVELI,2026-11-30,,false,true,no results
+bp_13_vm_chathiram,VM CHATHIRAM,TIRUNELVELI,13,,,not_found,none,openstreetmap_nominatim,VM CHATHIRAM TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-4_theater_stop,THEATER STOP,VILATHIKULAM,LAP-4,,,not_found,none,openstreetmap_nominatim,THEATER STOP VILATHIKULAM,2026-11-30,,false,true,no results
+bp_lap-12_karumathi_madam,KARUMATHI MADAM,VIRUDHUNAGAR,LAP-12,,,not_found,none,openstreetmap_nominatim,KARUMATHI MADAM VIRUDHUNAGAR,2026-11-30,,false,true,no results
+bp_31_mela_karanthai,MELA KARANTHAI,ARUPPUKOTTAI,31,,,not_found,none,openstreetmap_nominatim,MELA KARANTHAI ARUPPUKOTTAI,2026-11-30,,false,true,no results
+bp_lap-4_ilampoovanam,ILAMPOOVANAM,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,ILAMPOOVANAM ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_lap-4_keela_vasal,KEELA VASAL,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,KEELA VASAL ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_lap-5_kalugumalai,KALUGUMALAI,KALUGUMALAI,LAP-5,,,implausible,none,openstreetmap_nominatim,"KALUGUMALAI, KALUGUMALAI, Tamil Nadu, India",2026-11-30,,false,true,"116.6 km from ""KALUGUMALAI"""
+bp_lap-5_nalatinputhur,NALATINPUTHUR,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,NALATINPUTHUR KALUGUMALAI,2026-11-30,,false,true,no results
+bp_9_bus_stand,BUS STAND,KAYATHAR,9,,,not_found,none,openstreetmap_nominatim,BUS STAND KAYATHAR,2026-11-30,,false,true,no results
+bp_19_bus_stand,BUS STAND,KOVILPATTI,19,9.175034,77.865927,found,high,openstreetmap_nominatim,"BUS STAND, KOVILPATTI, Tamil Nadu, India",2026-11-30,0.31,false,false,name match 100%; 0.3 km from place centre
+bp_19_by_pass,BY PASS,KOVILPATTI,19,,,not_found,none,openstreetmap_nominatim,BY PASS KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-6_honda_showroom,HONDA SHOWROOM,KOVILPATTI,LAP-6,,,not_found,none,openstreetmap_nominatim,HONDA SHOWROOM KOVILPATTI,2026-11-30,,false,true,no results
+bp_12_original_compound,ORIGINAL COMPOUND,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,ORIGINAL COMPOUND KOVILPATTI,2026-11-30,,false,true,no results
+bp_27_subhanagar_kovil,SUBHANAGAR KOVIL,KOVILPATTI,27,,,not_found,none,openstreetmap_nominatim,SUBHANAGAR KOVIL KOVILPATTI,2026-11-30,,false,true,no results
+bp_29_sevelkulam,SEVELKULAM,SANKARANKOVIL,29,,,not_found,none,openstreetmap_nominatim,SEVELKULAM SANKARANKOVIL,2026-11-30,,false,true,no results
+bp_15_k_r_mill,K.R.MILL,SATTUR,15,,,not_found,none,openstreetmap_nominatim,K.R.MILL SATTUR,2026-11-30,,false,true,no results
+bp_16_bus_stand,BUS STAND,SIVAKASI,16,9.447001,77.801950,found,high,openstreetmap_nominatim,"BUS STAND, SIVAKASI, Tamil Nadu, India",2026-11-30,2.25,false,false,name match 100%; 2.3 km from place centre
+bp_8_chathiram,CHATHIRAM,THOOTHUKUDI,8,,,not_found,none,openstreetmap_nominatim,CHATHIRAM THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_20_new_bus_stand,NEW BUS STAND,THOOTHUKUDI,20,,,skipped_test_data,none,openstreetmap_nominatim,,2026-11-30,,false,true,test data is never geocoded for production
+bp_8_spic_nagar,SPIC NAGAR,THOOTHUKUDI,8,,,not_found,none,openstreetmap_nominatim,SPIC NAGAR THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_1_annai_kalyana_mandapam,ANNAI KALYANA MANDAPAM,TIRUNELVELI,1,,,not_found,none,openstreetmap_nominatim,ANNAI KALYANA MANDAPAM TIRUNELVELI,2026-11-30,,false,true,no results
+bp_25_rotikadai,ROTIKADAI,TIRUNELVELI,25,,,not_found,none,openstreetmap_nominatim,ROTIKADAI TIRUNELVELI,2026-11-30,,false,true,no results
+bp_9_thiyagaraja_nagr_eb,THIYAGARAJA NAGR EB,TIRUNELVELI,9,,,not_found,none,openstreetmap_nominatim,THIYAGARAJA NAGR EB TIRUNELVELI,2026-11-30,,false,true,no results
+bp_17_thondar_sannathi,THONDAR SANNATHI,TIRUNELVELI,17,,,implausible,none,openstreetmap_nominatim,"THONDAR SANNATHI, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"23.1 km from ""TIRUNELVELI"""
+bp_21_villichery_tirunelveli,VILLICHERY,TIRUNELVELI,21,,,not_found,none,openstreetmap_nominatim,VILLICHERY TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-4_kumaragiri_vilathikulam,KUMARAGIRI,VILATHIKULAM,LAP-4,,,not_found,none,openstreetmap_nominatim,KUMARAGIRI VILATHIKULAM,2026-11-30,,false,true,no results
+bp_14_john_born_duraiyur,JOHN BORN,DURAIYUR,14,,,not_found,none,openstreetmap_nominatim,JOHN BORN DURAIYUR,2026-11-30,,false,true,no results
+bp_lap-4_ettayapuram_bustand,ETTAYAPURAM BUSTAND,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,ETTAYAPURAM BUSTAND ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_lap-4_kalugasalapuram,KALUGASALAPURAM,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,KALUGASALAPURAM ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_lap-11_lpl_park,LPL PARK,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,LPL PARK ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_21_villichery_kayathar,VILLICHERY,KAYATHAR,21,,,not_found,none,openstreetmap_nominatim,VILLICHERY KAYATHAR,2026-11-30,,false,true,no results
+bp_24_arun_bakkery,ARUN BAKKERY,KOVILPATTI,24,,,not_found,none,openstreetmap_nominatim,ARUN BAKKERY KOVILPATTI,2026-11-30,,false,true,no results
+bp_12_chinthamani_nagar,CHINTHAMANI NAGAR,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,CHINTHAMANI NAGAR KOVILPATTI,2026-11-30,,false,true,no results
+bp_24_new_road_railway_station,NEW ROAD RAILWAY STATION,KOVILPATTI,24,,,not_found,none,openstreetmap_nominatim,NEW ROAD RAILWAY STATION KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-8_salaiputhur,SALAIPUTHUR,KOVILPATTI,LAP-8,,,not_found,none,openstreetmap_nominatim,SALAIPUTHUR KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-8_kamaraj_nagar,KAMARAJ NAGAR,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,KAMARAJ NAGAR MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_lap-7_pasuvanthanai,PASUVANTHANAI,PUTHIYAMPUTHUR,LAP-7,,,not_found,none,openstreetmap_nominatim,PASUVANTHANAI PUTHIYAMPUTHUR,2026-11-30,,false,true,no results
+bp_30_anna_nagar,ANNA NAGAR,THOOTHUKUDI,30,,,implausible,none,openstreetmap_nominatim,"ANNA NAGAR, THOOTHUKUDI, Tamil Nadu, India",2026-11-30,,false,true,"15.7 km from ""THOOTHUKUDI"""
+bp_3_pallivasal,PALLIVASAL,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,PALLIVASAL THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_9_krishna_hospital,KRISHNA HOSPITAL,TIRUNELVELI,9,,,implausible,none,openstreetmap_nominatim,"KRISHNA HOSPITAL, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"22.2 km from ""TIRUNELVELI"""
+bp_13_ktc_nagar,KTC NAGAR,TIRUNELVELI,13,,,implausible,none,openstreetmap_nominatim,"KTC NAGAR, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"28.6 km from ""TIRUNELVELI"""
+bp_28_new_bus_stand,NEW BUS STAND,TIRUNELVELI,28,,,implausible,none,openstreetmap_nominatim,"NEW BUS STAND, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"98.1 km from ""TIRUNELVELI"""
+bp_21_ram_popular,RAM POPULAR,TIRUNELVELI,21,,,not_found,none,openstreetmap_nominatim,RAM POPULAR TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-4_bus_stand_vk,BUS STAND VK,VILATHIKULAM,LAP-4,,,not_found,none,openstreetmap_nominatim,BUS STAND VK VILATHIKULAM,2026-11-30,,false,true,no results
+bp_lap-11_gvn_college,GVN COLLEGE,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,GVN COLLEGE ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_9_kayathar_bustand,KAYATHAR BUSTAND,KAYATHAR,9,,,not_found,none,openstreetmap_nominatim,KAYATHAR BUSTAND KAYATHAR,2026-11-30,,false,true,no results
+bp_12_rto_office,RTO OFFICE,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,RTO OFFICE KOVILPATTI,2026-11-30,,false,true,no results
+bp_27_new_bus_stand_rajapalayam,NEW BUS STAND,RAJAPALAYAM,27,,,duplicate_coordinate,none,openstreetmap_nominatim,"NEW BUS STAND, RAJAPALAYAM, Tamil Nadu, India",2026-11-30,,false,true,Coordinate cleared: OSM candidate matched another distinct stop. Unresolved pending location evidence; candidate group and coordinates are recorded in geo_duplicates.json.
+bp_29_shanthi_clinic,SHANTHI CLINIC,SANKARANKOVIL,29,9.174205,77.538208,found,medium,openstreetmap_nominatim,"SHANTHI CLINIC, SANKARANKOVIL, Tamil Nadu, India",2026-11-30,0.56,false,true,name match 50%; 0.6 km from place centre
+bp_29_water_tank,WATER TANK,SANKARANKOVIL,29,,,not_found,none,openstreetmap_nominatim,WATER TANK SANKARANKOVIL,2026-11-30,,false,true,no results
+bp_15_police_station,POLICE STATION,SATTUR,15,,,not_found,none,openstreetmap_nominatim,POLICE STATION SATTUR,2026-11-30,,false,true,no results
+bp_30_ktc_nagar,KTC NAGAR,THOOTHUKUDI,30,,,not_found,none,openstreetmap_nominatim,KTC NAGAR THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_3_mela_arasaradi,MELA ARASARADI,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,MELA ARASARADI THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_3_miller_puram,MILLER PURAM,THOOTHUKUDI,3,,,implausible,none,openstreetmap_nominatim,"MILLER PURAM, THOOTHUKUDI, Tamil Nadu, India",2026-11-30,,false,true,"15.4 km from ""THOOTHUKUDI"""
+bp_1_bharathi_nagar,BHARATHI NAGAR,TIRUNELVELI,1,,,not_found,none,openstreetmap_nominatim,BHARATHI NAGAR TIRUNELVELI,2026-11-30,,false,true,no results
+bp_9_sevai_illam,SEVAI ILLAM,TIRUNELVELI,9,,,not_found,none,openstreetmap_nominatim,SEVAI ILLAM TIRUNELVELI,2026-11-30,,false,true,no results
+bp_23_vaikal_palam,VAIKAL PALAM,TIRUNELVELI,23,,,not_found,none,openstreetmap_nominatim,VAIKAL PALAM TIRUNELVELI,2026-11-30,,false,true,no results
+bp_14_duraisamypuram,DURAISAMYPURAM,DURAIYUR,14,,,not_found,none,openstreetmap_nominatim,DURAISAMYPURAM DURAIYUR,2026-11-30,,false,true,no results
+bp_31_theppakulam,THEPPAKULAM,ETTAYAPURAM,31,,,not_found,none,openstreetmap_nominatim,THEPPAKULAM ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_lap-5_kalavasal,KALAVASAL,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,KALAVASAL KALUGUMALAI,2026-11-30,,false,true,no results
+bp_lap-5_m_duraisamypuram,M.DURAISAMYPURAM,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,M.DURAISAMYPURAM KALUGUMALAI,2026-11-30,,false,true,no results
+bp_lap-5_pillayar_kovil,PILLAYAR KOVIL,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,PILLAYAR KOVIL KALUGUMALAI,2026-11-30,,false,true,no results
+bp_14_john_born_kovilpatti,JOHN BORN,KOVILPATTI,14,,,not_found,none,openstreetmap_nominatim,JOHN BORN KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-6_mangala_vinayagar_kovil,MANGALA VINAYAGAR KOVIL,KOVILPATTI,LAP-6,,,not_found,none,openstreetmap_nominatim,MANGALA VINAYAGAR KOVIL KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-6_sipcot,SIPCOT,KOVILPATTI,LAP-6,,,not_found,none,openstreetmap_nominatim,SIPCOT KOVILPATTI,2026-11-30,,false,true,no results
+bp_19_subway,SUBWAY,KOVILPATTI,19,,,not_found,none,openstreetmap_nominatim,SUBWAY KOVILPATTI,2026-11-30,,false,true,no results
+bp_1_anbunagar_water_tank,ANBUNAGAR WATER TANK,TIRUNELVELI,1,,,not_found,none,openstreetmap_nominatim,ANBUNAGAR WATER TANK TIRUNELVELI,2026-11-30,,false,true,no results
+bp_17_katchi_mandapam,KATCHI MANDAPAM,TIRUNELVELI,17,,,not_found,none,openstreetmap_nominatim,KATCHI MANDAPAM TIRUNELVELI,2026-11-30,,false,true,no results
+bp_28_kuruchi,KURUCHI,TIRUNELVELI,28,,,not_found,none,openstreetmap_nominatim,KURUCHI TIRUNELVELI,2026-11-30,,false,true,no results
+bp_23_new_colony_thathanoothu,NEW COLONY(THATHANOOTHU),TIRUNELVELI,23,,,not_found,none,openstreetmap_nominatim,NEW COLONY(THATHANOOTHU) TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-4_kumaragiri_ettayapuram,KUMARAGIRI,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,KUMARAGIRI ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_27_subha_nagar_illayarasanenthal,SUBHA NAGAR,ILLAYARASANENTHAL,27,,,not_found,none,openstreetmap_nominatim,SUBHA NAGAR ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_lap-8_eb_colony,EB COLONY,KOVILPATTI,LAP-8,,,not_found,none,openstreetmap_nominatim,EB COLONY KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-8_velsmahal,VELSMAHAL,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,VELSMAHAL MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_27_subha_nagar_rajapalayam,SUBHA NAGAR,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,SUBHA NAGAR RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_30_vvd_signal,VVD SIGNAL,THOOTHUKUDI,30,,,not_found,none,openstreetmap_nominatim,VVD SIGNAL THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_21_court,COURT,TIRUNELVELI,21,,,implausible,none,openstreetmap_nominatim,"COURT, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"27.0 km from ""TIRUNELVELI"""
+bp_7_junction,JUNCTION,TIRUNELVELI,7,,,implausible,none,openstreetmap_nominatim,"JUNCTION, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"24.6 km from ""TIRUNELVELI"""
+bp_28_thachanallur_byepass,THACHANALLUR BYEPASS,TIRUNELVELI,28,,,not_found,none,openstreetmap_nominatim,THACHANALLUR BYEPASS TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-12_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,LAP-12,9.556296,77.947430,found,high,openstreetmap_nominatim,"COLLECTOR OFFICE, VIRUDHUNAGAR, Tamil Nadu, India",2026-11-30,11.64,true,false,"Manually checked against OSM Nominatim node 2445788779: District Collector's Office, Virudhunagar Bypass Road, Kooraikundu, Virudhunagar. Source: https://www.openstreetmap.org/node/2445788779. Same physical stop as the other listed bus stop; coordinate is derived only; college confirmation and admin approval remain unconfirmed."
+bp_lap-12_r_r_nagar,R.R.NAGAR,VIRUDHUNAGAR,LAP-12,,,implausible,none,openstreetmap_nominatim,"R.R.NAGAR, VIRUDHUNAGAR, Tamil Nadu, India",2026-11-30,,false,true,"32.1 km from ""VIRUDHUNAGAR"""
+bp_lap-12_soolakarai,SOOLAKARAI,VIRUDHUNAGAR,LAP-12,,,not_found,none,openstreetmap_nominatim,SOOLAKARAI VIRUDHUNAGAR,2026-11-30,,false,true,no results
+bp_31_new_bus_stand,NEW BUS STAND,ARUPPUKOTTAI,31,,,not_found,none,openstreetmap_nominatim,NEW BUS STAND ARUPPUKOTTAI,2026-11-30,,false,true,no results
+bp_14_essar_bulk,ESSAR BULK,DURAIYUR,14,,,not_found,none,openstreetmap_nominatim,ESSAR BULK DURAIYUR,2026-11-30,,false,true,no results
+bp_14_pandavarmangalam,PANDAVARMANGALAM,DURAIYUR,14,,,not_found,none,openstreetmap_nominatim,PANDAVARMANGALAM DURAIYUR,2026-11-30,,false,true,no results
+bp_lap-4_kansapuram,KANSAPURAM,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,KANSAPURAM ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_lap-5_mudukkumeendanpatti,MUDUKKUMEENDANPATTI,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,MUDUKKUMEENDANPATTI KALUGUMALAI,2026-11-30,,false,true,no results
+bp_12_ravikumar_water,RAVIKUMAR WATER,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,RAVIKUMAR WATER KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-4_sipcot,SIPCOT,KOVILPATTI,LAP-4,,,not_found,none,openstreetmap_nominatim,SIPCOT KOVILPATTI,2026-11-30,,false,true,no results
+bp_19_tvs,TVS,KOVILPATTI,19,,,not_found,none,openstreetmap_nominatim,TVS KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-8_brindhavan_school,BRINDHAVAN SCHOOL,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,BRINDHAVAN SCHOOL MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_lap-7_kuruvinatham,KURUVINATHAM,PUTHIYAMPUTHUR,LAP-7,,,not_found,none,openstreetmap_nominatim,KURUVINATHAM PUTHIYAMPUTHUR,2026-11-30,,false,true,no results
+bp_27_sippiparai,SIPPIPARAI,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,SIPPIPARAI RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_15_fire_service,FIRE SERVICE,SATTUR,15,,,not_found,none,openstreetmap_nominatim,FIRE SERVICE SATTUR,2026-11-30,,false,true,no results
+bp_3_cholapuram,CHOLAPURAM,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,CHOLAPURAM THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_3_kamarajar_college,KAMARAJAR COLLEGE,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,KAMARAJAR COLLEGE THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_23_savalaperi,SAVALAPERI,TIRUNELVELI,23,,,not_found,none,openstreetmap_nominatim,SAVALAPERI TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-4_thevar_silai,THEVAR SILAI,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,THEVAR SILAI ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_22_arun_bakkery,ARUN BAKKERY,KOVILPATTI,22,,,not_found,none,openstreetmap_nominatim,ARUN BAKKERY KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-6_meena_hotel,MEENA HOTEL,KOVILPATTI,LAP-6,,,not_found,none,openstreetmap_nominatim,MEENA HOTEL KOVILPATTI,2026-11-30,,false,true,no results
+bp_29_bus_stand,BUS STAND,SANKARANKOVIL,29,9.175508,77.545517,found,high,openstreetmap_nominatim,"BUS STAND, SANKARANKOVIL, Tamil Nadu, India",2026-11-30,1.27,false,false,name match 100%; 1.3 km from place centre
+bp_29_railway_gate,RAILWAY GATE,SANKARANKOVIL,29,,,not_found,none,openstreetmap_nominatim,RAILWAY GATE SANKARANKOVIL,2026-11-30,,false,true,no results
+bp_15_bus_stand,BUS STAND,SATTUR,15,9.356702,77.919319,found,high,openstreetmap_nominatim,"BUS STAND, SATTUR, Tamil Nadu, India",2026-11-30,4.52,false,false,name match 100%; 4.5 km from place centre
+bp_15_sadayampatti,SADAYAMPATTI,SATTUR,15,,,not_found,none,openstreetmap_nominatim,SADAYAMPATTI SATTUR,2026-11-30,,false,true,no results
+bp_13_vms_kalyana_mandapam,VMS KALYANA MANDAPAM,TIRUNELVELI,13,,,not_found,none,openstreetmap_nominatim,VMS KALYANA MANDAPAM TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-11_illayarasanenthal,ILLAYARASANENTHAL,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,ILLAYARASANENTHAL ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_lap-10_kadalaiyur,KADALAIYUR,KADALAIYUR,LAP-10,9.201463,77.943039,found,high,openstreetmap_nominatim,"KADALAIYUR, KADALAIYUR, Tamil Nadu, India",2026-11-30,5.89,false,false,name match 100%; 5.9 km from place centre
+bp_2_villichery,VILLICHERY,KAYATHAR,2,,,not_found,none,openstreetmap_nominatim,VILLICHERY KAYATHAR,2026-11-30,,false,true,no results
+bp_24_police_quarters,POLICE QUARTERS,KOVILPATTI,24,,,not_found,none,openstreetmap_nominatim,POLICE QUARTERS KOVILPATTI,2026-11-30,,false,true,no results
+bp_24_raj_mahal,RAJ MAHAL,KOVILPATTI,24,,,not_found,none,openstreetmap_nominatim,RAJ MAHAL KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-6_veterinary_hospital,VETERINARY HOSPITAL,KOVILPATTI,LAP-6,,,not_found,none,openstreetmap_nominatim,VETERINARY HOSPITAL KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-8_annamalai_nagar,ANNAMALAI NAGAR,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,ANNAMALAI NAGAR MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_lap-8_bombay_sweets,BOMBAY SWEETS,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,BOMBAY SWEETS MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_lap-8_manthithoppu,MANTHITHOPPU,MANTHITHOPPU,LAP-8,9.158958,77.864541,found,high,openstreetmap_nominatim,MANTHITHOPPU MANTHITHOPPU,2026-11-30,1.05,false,false,name match 100%; 1.0 km from place centre
+bp_lap-8_pasuvanthanai,PASUVANTHANAI,PUTHIYAMPUTHUR,LAP-8,,,not_found,none,openstreetmap_nominatim,PASUVANTHANAI PUTHIYAMPUTHUR,2026-11-30,,false,true,no results
+bp_27_old_busstand,OLD BUSSTAND,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,OLD BUSSTAND RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_3_bryant_nagar,BRYANT NAGAR,THOOTHUKUDI,3,,,implausible,none,openstreetmap_nominatim,"BRYANT NAGAR, THOOTHUKUDI, Tamil Nadu, India",2026-11-30,,false,true,"15.9 km from ""THOOTHUKUDI"""
+bp_8_old_harber_srm_hotel,OLD HARBER(SRM HOTEL),THOOTHUKUDI,8,,,not_found,none,openstreetmap_nominatim,OLD HARBER(SRM HOTEL) THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_17_arunagiri_theater,ARUNAGIRI THEATER,TIRUNELVELI,17,,,not_found,none,openstreetmap_nominatim,ARUNAGIRI THEATER TIRUNELVELI,2026-11-30,,false,true,no results
+bp_1_jeba_garden,JEBA GARDEN,TIRUNELVELI,1,,,implausible,none,openstreetmap_nominatim,"JEBA GARDEN, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"23.8 km from ""TIRUNELVELI"""
+bp_9_maharaja_nagar_uzhavar_santhai,MAHARAJA NAGAR(UZHAVAR SANTHAI),TIRUNELVELI,9,,,not_found,none,openstreetmap_nominatim,MAHARAJA NAGAR(UZHAVAR SANTHAI) TIRUNELVELI,2026-11-30,,false,true,no results
+bp_25_mdt_college,MDT COLLEGE,TIRUNELVELI,25,,,implausible,none,openstreetmap_nominatim,"MDT COLLEGE, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"20.4 km from ""TIRUNELVELI"""
+bp_1_pushpalatha_school,PUSHPALATHA SCHOOL,TIRUNELVELI,1,,,not_found,none,openstreetmap_nominatim,PUSHPALATHA SCHOOL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-4_bus_stand,BUS STAND,VILATHIKULAM,LAP-4,,,not_found,none,openstreetmap_nominatim,BUS STAND VILATHIKULAM,2026-11-30,,false,true,no results
+bp_14_kamanayakanpatti_duraiyur,KAMANAYAKANPATTI,DURAIYUR,14,,,not_found,none,openstreetmap_nominatim,KAMANAYAKANPATTI DURAIYUR,2026-11-30,,false,true,no results
+bp_lap-11_radhakrisnan_nagar,RADHAKRISNAN NAGAR,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,RADHAKRISNAN NAGAR ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_lap-11_sai_nagar,SAI NAGAR,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,SAI NAGAR ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_24_shanmuga_nagar,SHANMUGA NAGAR,KOVILPATTI,24,,,not_found,none,openstreetmap_nominatim,SHANMUGA NAGAR KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-4_shanmugatheater,SHANMUGATHEATER,KOVILPATTI,LAP-4,,,not_found,none,openstreetmap_nominatim,SHANMUGATHEATER KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-8_balaji_nagar,BALAJI NAGAR,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,BALAJI NAGAR MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_27_bus_stand,BUS STAND,RAJAPALAYAM,27,,,duplicate_coordinate,none,openstreetmap_nominatim,"BUS STAND, RAJAPALAYAM, Tamil Nadu, India",2026-11-30,,false,true,Coordinate cleared: OSM candidate matched another distinct stop. Unresolved pending location evidence; candidate group and coordinates are recorded in geo_duplicates.json.
+bp_27_nakalamuthanpatti,NAKALAMUTHANPATTI,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,NAKALAMUTHANPATTI RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_15_prc_depo,PRC DEPO,SATTUR,15,,,not_found,none,openstreetmap_nominatim,PRC DEPO SATTUR,2026-11-30,,false,true,no results
+bp_30_4th_railway_gate,4TH RAILWAY GATE,THOOTHUKUDI,30,,,not_found,none,openstreetmap_nominatim,4TH RAILWAY GATE THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_3_govt_polytechnic,GOVT POLYTECHNIC,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,GOVT POLYTECHNIC THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_3_keela_eral,KEELA ERAL,THOOTHUKUDI,3,,,implausible,none,openstreetmap_nominatim,"KEELA ERAL, THOOTHUKUDI, Tamil Nadu, India",2026-11-30,,false,true,"28.2 km from ""THOOTHUKUDI"""
+bp_25_chekadi,CHEKADI,TIRUNELVELI,25,,,not_found,none,openstreetmap_nominatim,CHEKADI TIRUNELVELI,2026-11-30,,false,true,no results
+bp_7_ram_theater,RAM THEATER,TIRUNELVELI,7,,,implausible,none,openstreetmap_nominatim,"RAM THEATER, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"25.8 km from ""TIRUNELVELI"""
+bp_21_shanthi_nagar,SHANTHI NAGAR,TIRUNELVELI,21,,,not_found,none,openstreetmap_nominatim,SHANTHI NAGAR TIRUNELVELI,2026-11-30,,false,true,no results
+bp_17_town,TOWN,TIRUNELVELI,17,,,implausible,none,openstreetmap_nominatim,"TOWN, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"23.1 km from ""TIRUNELVELI"""
+bp_lap-12_govt_hospital,GOVT HOSPITAL,VIRUDHUNAGAR,LAP-12,,,implausible,none,openstreetmap_nominatim,"GOVT HOSPITAL, VIRUDHUNAGAR, Tamil Nadu, India",2026-11-30,,false,true,"25.4 km from ""VIRUDHUNAGAR"""
+bp_lap-11_new_bus_stand,NEW BUS STAND,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,NEW BUS STAND ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_lap-10_lingampatti,LINGAMPATTI,KADALAIYUR,LAP-10,,,not_found,none,openstreetmap_nominatim,LINGAMPATTI KADALAIYUR,2026-11-30,,false,true,no results
+bp_lap-5_kovil_vasal,KOVIL VASAL,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,KOVIL VASAL KALUGUMALAI,2026-11-30,,false,true,no results
+bp_24_padma_hospital,PADMA HOSPITAL,KOVILPATTI,24,9.173886,77.867068,found,high,openstreetmap_nominatim,"PADMA HOSPITAL, KOVILPATTI, Tamil Nadu, India",2026-11-30,0.26,false,false,name match 100%; 0.3 km from place centre
+bp_lap-8_punitha_ohm,PUNITHA OHM,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,PUNITHA OHM MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_8_thanthi_office,THANTHI OFFICE,THOOTHUKUDI,8,,,implausible,none,openstreetmap_nominatim,"THANTHI OFFICE, THOOTHUKUDI, Tamil Nadu, India",2026-11-30,,false,true,"17.9 km from ""THOOTHUKUDI"""
+bp_17_ganesh_theatre,GANESH THEATRE,TIRUNELVELI,17,,,implausible,none,openstreetmap_nominatim,"GANESH THEATRE, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"22.5 km from ""TIRUNELVELI"""
+bp_13_lakshmi_mahal,LAKSHMI MAHAL,TIRUNELVELI,13,,,not_found,none,openstreetmap_nominatim,LAKSHMI MAHAL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_23_palay_bus_stand,PALAY BUS STAND,TIRUNELVELI,23,,,implausible,none,openstreetmap_nominatim,"PALAY BUS STAND, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"25.2 km from ""TIRUNELVELI"""
+bp_25_pettai_iti,PETTAI(ITI),TIRUNELVELI,25,,,not_found,none,openstreetmap_nominatim,PETTAI(ITI) TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-4_shanmugavel_nagar,SHANMUGAVEL NAGAR,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,SHANMUGAVEL NAGAR ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_lap-5_vanaramutti,VANARAMUTTI,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,VANARAMUTTI KALUGUMALAI,2026-11-30,,false,true,no results
+bp_12_loyal_mill_colony,LOYAL MILL COLONY,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,LOYAL MILL COLONY KOVILPATTI,2026-11-30,,false,true,no results
+bp_27_new_bus_stand_kovilpatti,NEW BUS STAND,KOVILPATTI,27,,,not_found,none,openstreetmap_nominatim,NEW BUS STAND KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-4_thitankulam,THITANKULAM,KOVILPATTI,LAP-4,,,not_found,none,openstreetmap_nominatim,THITANKULAM KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-7_ottapidaram,OTTAPIDARAM,PUTHIYAMPUTHUR,LAP-7,,,duplicate_coordinate,none,openstreetmap_nominatim,"OTTAPIDARAM, PUTHIYAMPUTHUR, Tamil Nadu, India",2026-11-30,,false,true,Coordinate cleared: OSM candidate matched another distinct stop. Unresolved pending location evidence; candidate group and coordinates are recorded in geo_duplicates.json.
+bp_15_venkatachalapuram,VENKATACHALAPURAM,SATTUR,15,9.374774,77.910287,found,high,openstreetmap_nominatim,"VENKATACHALAPURAM, SATTUR, Tamil Nadu, India",2026-11-30,6.75,false,false,name match 100%; 6.7 km from place centre
+bp_7_chennai_silks,CHENNAI SILKS,TIRUNELVELI,7,,,implausible,none,openstreetmap_nominatim,"CHENNAI SILKS, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"25.1 km from ""TIRUNELVELI"""
+bp_13_thiyagaraja_nagr,THIYAGARAJA NAGR,TIRUNELVELI,13,,,not_found,none,openstreetmap_nominatim,THIYAGARAJA NAGR TIRUNELVELI,2026-11-30,,false,true,no results
+bp_28_xavier_colony,XAVIER COLONY,TIRUNELVELI,28,,,not_found,none,openstreetmap_nominatim,XAVIER COLONY TIRUNELVELI,2026-11-30,,false,true,no results
+bp_18_library,LIBRARY,VIRUDHUNAGAR,18,9.590695,77.948833,found,medium,openstreetmap_nominatim,"LIBRARY, VIRUDHUNAGAR, Tamil Nadu, India",2026-11-30,14.39,false,true,name match 100%; 14.4 km from place centre
+bp_lap-11_old_appanery,OLD APPANERY,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,OLD APPANERY ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_lap-11_sai_ram_nagar,SAI RAM NAGAR,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,SAI RAM NAGAR ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_2_idaiseval_chathirapatti,IDAISEVAL(CHATHIRAPATTI),KAYATHAR,2,,,not_found,none,openstreetmap_nominatim,IDAISEVAL(CHATHIRAPATTI) KAYATHAR,2026-11-30,,false,true,no results
+bp_12_karuppasamy_hospital,KARUPPASAMY HOSPITAL,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,KARUPPASAMY HOSPITAL KOVILPATTI,2026-11-30,,false,true,no results
+bp_24_market,MARKET,KOVILPATTI,24,,,not_found,none,openstreetmap_nominatim,MARKET KOVILPATTI,2026-11-30,,false,true,no results
+bp_lap-8_liberty,LIBERTY,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,LIBERTY MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_27_mukoottumalai,MUKOOTTUMALAI,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,MUKOOTTUMALAI RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_29_new_bus_stand,NEW BUS STAND,SANKARANKOVIL,29,,,implausible,none,openstreetmap_nominatim,"NEW BUS STAND, SANKARANKOVIL, Tamil Nadu, India",2026-11-30,,false,true,"29.1 km from ""SANKARANKOVIL"""
+bp_15_padanthal_bypass,PADANTHAL BYPASS,SATTUR,15,,,not_found,none,openstreetmap_nominatim,PADANTHAL BYPASS SATTUR,2026-11-30,,false,true,no results
+bp_20_apc_college,APC COLLEGE,THOOTHUKUDI,20,,,not_found,none,openstreetmap_nominatim,APC COLLEGE THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_8_camp_i,CAMP-I,THOOTHUKUDI,8,,,not_found,none,openstreetmap_nominatim,CAMP-I THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_3_chidhambara_nagar,CHIDHAMBARA NAGAR,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,CHIDHAMBARA NAGAR THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_30_chinnadurai_co,CHINNADURAI&CO,THOOTHUKUDI,30,,,not_found,none,openstreetmap_nominatim,CHINNADURAI&CO THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_3_madathur_by_pass_bridge,MADATHUR BY PASS BRIDGE,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,MADATHUR BY PASS BRIDGE THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_13_krishna_hospital,KRISHNA HOSPITAL,TIRUNELVELI,13,,,implausible,none,openstreetmap_nominatim,"KRISHNA HOSPITAL, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"22.2 km from ""TIRUNELVELI"""
+bp_1_sudalai_kovil,SUDALAI KOVIL,TIRUNELVELI,1,,,not_found,none,openstreetmap_nominatim,SUDALAI KOVIL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-12_post_office,POST OFFICE,VIRUDHUNAGAR,LAP-12,,,implausible,none,openstreetmap_nominatim,"POST OFFICE, VIRUDHUNAGAR, Tamil Nadu, India",2026-11-30,,false,true,"25.2 km from ""VIRUDHUNAGAR"""
+bp_31_k_m_medical,K.M.MEDICAL,ARUPPUKOTTAI,31,,,not_found,none,openstreetmap_nominatim,K.M.MEDICAL ARUPPUKOTTAI,2026-11-30,,false,true,no results
+bp_2_kadambur_road,KADAMBUR ROAD,KAYATHAR,2,8.974215,77.814978,found,high,openstreetmap_nominatim,"KADAMBUR ROAD, KAYATHAR, Tamil Nadu, India",2026-11-30,5.51,false,false,name match 100%; 5.5 km from place centre
+bp_23_apple_tree,APPLE TREE,TIRUNELVELI,23,,,not_found,none,openstreetmap_nominatim,APPLE TREE TIRUNELVELI,2026-11-30,,false,true,no results
+bp_1_idaiseval,IDAISEVAL,TIRUNELVELI,1,,,not_found,none,openstreetmap_nominatim,IDAISEVAL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_28_komba_office,KOMBA OFFICE,TIRUNELVELI,28,,,not_found,none,openstreetmap_nominatim,KOMBA OFFICE TIRUNELVELI,2026-11-30,,false,true,no results
+bp_25_police_station,POLICE STATION,TIRUNELVELI,25,8.667191,77.584097,found,medium,openstreetmap_nominatim,"POLICE STATION, TIRUNELVELI, Tamil Nadu, India",2026-11-30,13.09,false,true,name match 100%; 13.1 km from place centre
+bp_13_pottal,POTTAL,TIRUNELVELI,13,,,not_found,none,openstreetmap_nominatim,POTTAL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_13_rajagopalapuram,RAJAGOPALAPURAM,TIRUNELVELI,13,,,not_found,none,openstreetmap_nominatim,RAJAGOPALAPURAM TIRUNELVELI,2026-11-30,,false,true,no results
+bp_31_govt_hospital,GOVT HOSPITAL,ARUPPUKOTTAI,31,,,implausible,none,openstreetmap_nominatim,"GOVT HOSPITAL, ARUPPUKOTTAI, Tamil Nadu, India",2026-11-30,,false,true,"68.3 km from ""ARUPPUKOTTAI"""
+bp_31_kottur,KOTTUR,ARUPPUKOTTAI,31,,,not_found,none,openstreetmap_nominatim,KOTTUR ARUPPUKOTTAI,2026-11-30,,false,true,no results
+bp_lap-5_kalugumalai_pillaiyar_kovil,KALUGUMALAI PILLAIYAR KOVIL,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,KALUGUMALAI PILLAIYAR KOVIL KALUGUMALAI,2026-11-30,,false,true,no results
+bp_9_kayathar,KAYATHAR,KAYATHAR,9,8.944803,77.776083,ambiguous,medium,openstreetmap_nominatim,"KAYATHAR, KAYATHAR, Tamil Nadu, India",2026-11-30,0.53,false,true,name match 100%; 0.5 km from place centre; two different locations with equal support
+bp_lap-8_brindha_supermarket,BRINDHA SUPERMARKET,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,BRINDHA SUPERMARKET MANTHITHOPPU,2026-11-30,,false,true,no results
+bp_27_chathirai_patti,CHATHIRAI PATTI,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,CHATHIRAI PATTI RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_27_kalingapatti,KALINGAPATTI,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,KALINGAPATTI RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_lap-12_padanthal_bypass,PADANTHAL BYPASS,SATTUR,LAP-12,,,not_found,none,openstreetmap_nominatim,PADANTHAL BYPASS SATTUR,2026-11-30,,false,true,no results
+bp_3_kurukkusalai,KURUKKUSALAI,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,KURUKKUSALAI THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_21_gangai_kondan,GANGAI KONDAN,TIRUNELVELI,21,,,not_found,none,openstreetmap_nominatim,GANGAI KONDAN TIRUNELVELI,2026-11-30,,false,true,no results
+bp_21_kavery_hospital,KAVERY HOSPITAL,TIRUNELVELI,21,,,not_found,none,openstreetmap_nominatim,KAVERY HOSPITAL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_18_naduvapatti,NADUVAPATTI,VIRUDHUNAGAR,18,,,not_found,none,openstreetmap_nominatim,NADUVAPATTI VIRUDHUNAGAR,2026-11-30,,false,true,no results
+bp_18_soolakarai,SOOLAKARAI,VIRUDHUNAGAR,18,,,not_found,none,openstreetmap_nominatim,SOOLAKARAI VIRUDHUNAGAR,2026-11-30,,false,true,no results
+bp_14_kamanayakanpatti_puthiyamputhur,KAMANAYAKANPATTI,PUTHIYAMPUTHUR,14,,,not_found,none,openstreetmap_nominatim,KAMANAYAKANPATTI PUTHIYAMPUTHUR,2026-11-30,,false,true,no results
+bp_27_maiparai,MAIPARAI,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,MAIPARAI RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_15_ngo_colony,NGO COLONY,SATTUR,15,,,not_found,none,openstreetmap_nominatim,NGO COLONY SATTUR,2026-11-30,,false,true,no results
+bp_16_anupankulam,ANUPANKULAM,SIVAKASI,16,,,not_found,none,openstreetmap_nominatim,ANUPANKULAM SIVAKASI,2026-11-30,,false,true,no results
+bp_16_chinnakamanpatti,CHINNAKAMANPATTI,SIVAKASI,16,,,not_found,none,openstreetmap_nominatim,CHINNAKAMANPATTI SIVAKASI,2026-11-30,,false,true,no results
+bp_3_ethilappan_naiyakenpatti,ETHILAPPAN NAIYAKENPATTI,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,ETHILAPPAN NAIYAKENPATTI THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_21_chathirapatti,CHATHIRAPATTI,TIRUNELVELI,21,,,not_found,none,openstreetmap_nominatim,CHATHIRAPATTI TIRUNELVELI,2026-11-30,,false,true,no results
+bp_18_collector_office,COLLECTOR OFFICE,VIRUDHUNAGAR,18,9.556296,77.947430,found,high,openstreetmap_nominatim,"COLLECTOR OFFICE, VIRUDHUNAGAR, Tamil Nadu, India",2026-11-30,11.64,true,false,"Manually checked against OSM Nominatim node 2445788779: District Collector's Office, Virudhunagar Bypass Road, Kooraikundu, Virudhunagar. Source: https://www.openstreetmap.org/node/2445788779. Same physical stop as the other listed bus stop; coordinate is derived only; college confirmation and admin approval remain unconfirmed."
+bp_18_post_office,POST OFFICE,VIRUDHUNAGAR,18,,,implausible,none,openstreetmap_nominatim,"POST OFFICE, VIRUDHUNAGAR, Tamil Nadu, India",2026-11-30,,false,true,"25.2 km from ""VIRUDHUNAGAR"""
+bp_2_sivanarayanan_kalyanamandapam,SIVANARAYANAN KALYANAMANDAPAM,KAYATHAR,2,,,not_found,none,openstreetmap_nominatim,SIVANARAYANAN KALYANAMANDAPAM KAYATHAR,2026-11-30,,false,true,no results
+bp_28_ganapathi_mill,GANAPATHI MILL,TIRUNELVELI,28,,,not_found,none,openstreetmap_nominatim,GANAPATHI MILL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_13_kirshna_hospital,KIRSHNA HOSPITAL,TIRUNELVELI,13,,,not_found,none,openstreetmap_nominatim,KIRSHNA HOSPITAL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_23_tv_point,TV POINT,TIRUNELVELI,23,,,not_found,none,openstreetmap_nominatim,TV POINT TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-4_meenakshi_amman_kovil,MEENAKSHI AMMAN KOVIL,VILATHIKULAM,LAP-4,,,not_found,none,openstreetmap_nominatim,MEENAKSHI AMMAN KOVIL VILATHIKULAM,2026-11-30,,false,true,no results
+bp_lap-4_ettayapuram_mela_vasal,ETTAYAPURAM MELA VASAL,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,ETTAYAPURAM MELA VASAL ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_lap-5_police_station,POLICE STATION,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,POLICE STATION KALUGUMALAI,2026-11-30,,false,true,no results
+bp_23_kpn_travels,KPN TRAVELS,TIRUNELVELI,23,,,not_found,none,openstreetmap_nominatim,KPN TRAVELS TIRUNELVELI,2026-11-30,,false,true,no results
+bp_25_paraiyadi,PARAIYADI,TIRUNELVELI,25,,,not_found,none,openstreetmap_nominatim,PARAIYADI TIRUNELVELI,2026-11-30,,false,true,no results
+bp_lap-5_kalankaraipatti,KALANKARAIPATTI,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,KALANKARAIPATTI KALUGUMALAI,2026-11-30,,false,true,no results
+bp_9_suryamahal,SURYAMAHAL,KAYATHAR,9,,,not_found,none,openstreetmap_nominatim,SURYAMAHAL KAYATHAR,2026-11-30,,false,true,no results
+bp_12_meena_hotel,MEENA HOTEL,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,MEENA HOTEL KOVILPATTI,2026-11-30,,false,true,no results
+bp_29_sankarankovil,SANKARANKOVIL,SANKARANKOVIL,29,9.176419,77.526735,ambiguous,medium,openstreetmap_nominatim,"SANKARANKOVIL, SANKARANKOVIL, Tamil Nadu, India",2026-11-30,1.18,false,true,name match 100%; 1.2 km from place centre; two different locations with equal support
+bp_15_uppathur,UPPATHUR,SATTUR,15,9.258215,77.966865,found,high,openstreetmap_nominatim,"UPPATHUR, SATTUR, Tamil Nadu, India",2026-11-30,7.68,false,false,name match 100%; 7.7 km from place centre
+bp_8_old_harber,OLD HARBER,THOOTHUKUDI,8,,,not_found,none,openstreetmap_nominatim,OLD HARBER THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_1_church,CHURCH,TIRUNELVELI,1,,,implausible,none,openstreetmap_nominatim,"CHURCH, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"25.8 km from ""TIRUNELVELI"""
+bp_14_sivanthi_patti,SIVANTHI PATTI,DURAIYUR,14,,,not_found,none,openstreetmap_nominatim,SIVANTHI PATTI DURAIYUR,2026-11-30,,false,true,no results
+bp_lap-5_kalugumalai_mela_gate,KALUGUMALAI MELA GATE,KALUGUMALAI,LAP-5,,,not_found,none,openstreetmap_nominatim,KALUGUMALAI MELA GATE KALUGUMALAI,2026-11-30,,false,true,no results
+bp_8_arul_raj_hospital,ARUL RAJ HOSPITAL,THOOTHUKUDI,8,,,not_found,none,openstreetmap_nominatim,ARUL RAJ HOSPITAL THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_lap-4_padarntha_puli,PADARNTHA PULI,VILATHIKULAM,LAP-4,,,not_found,none,openstreetmap_nominatim,PADARNTHA PULI VILATHIKULAM,2026-11-30,,false,true,no results
+bp_31_sinthalakarai,SINTHALAKARAI,ARUPPUKOTTAI,31,,,not_found,none,openstreetmap_nominatim,SINTHALAKARAI ARUPPUKOTTAI,2026-11-30,,false,true,no results
+bp_lap-4_municipality,MUNICIPALITY,ETTAYAPURAM,LAP-4,,,not_found,none,openstreetmap_nominatim,MUNICIPALITY ETTAYAPURAM,2026-11-30,,false,true,no results
+bp_2_new_bus_stand,NEW BUS STAND,KAYATHAR,2,,,not_found,none,openstreetmap_nominatim,NEW BUS STAND KAYATHAR,2026-11-30,,false,true,no results
+bp_18_nhss_saravana_stores,NHSS(SARAVANA STORES),KOVILPATTI,18,,,not_found,none,openstreetmap_nominatim,NHSS(SARAVANA STORES) KOVILPATTI,2026-11-30,,false,true,no results
+bp_27_jawahar_maithanam,JAWAHAR MAITHANAM,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,JAWAHAR MAITHANAM RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_16_mani_nagar,MANI NAGAR,SIVAKASI,16,,,not_found,none,openstreetmap_nominatim,MANI NAGAR SIVAKASI,2026-11-30,,false,true,no results
+bp_9_kirshna_hospital,KIRSHNA HOSPITAL,TIRUNELVELI,9,,,not_found,none,openstreetmap_nominatim,KIRSHNA HOSPITAL TIRUNELVELI,2026-11-30,,false,true,no results
+bp_23_shanthi_sweets,SHANTHI SWEETS,TIRUNELVELI,23,,,implausible,none,openstreetmap_nominatim,"SHANTHI SWEETS, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"21.6 km from ""TIRUNELVELI"""
+bp_9_thiyagaraja_nagr,THIYAGARAJA NAGR,TIRUNELVELI,9,,,not_found,none,openstreetmap_nominatim,THIYAGARAJA NAGR TIRUNELVELI,2026-11-30,,false,true,no results
+bp_17_pothys,POTHYS,TIRUNELVELI,17,,,implausible,none,openstreetmap_nominatim,"POTHYS, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"23.3 km from ""TIRUNELVELI"""
+bp_1_xerox_point,XEROX POINT,TIRUNELVELI,1,,,not_found,none,openstreetmap_nominatim,XEROX POINT TIRUNELVELI,2026-11-30,,false,true,no results
+bp_31_sivan_kovil,SIVAN KOVIL,ARUPPUKOTTAI,31,,,implausible,none,openstreetmap_nominatim,"SIVAN KOVIL, ARUPPUKOTTAI, Tamil Nadu, India",2026-11-30,,false,true,"43.5 km from ""ARUPPUKOTTAI"""
+bp_14_kilavipatti,KILAVIPATTI,DURAIYUR,14,,,not_found,none,openstreetmap_nominatim,KILAVIPATTI DURAIYUR,2026-11-30,,false,true,no results
+bp_3_chatram_pallivasal,CHATRAM PALLIVASAL,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,CHATRAM PALLIVASAL THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_lap-11_sri_sairam_nagar,SRI SAIRAM NAGAR,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,SRI SAIRAM NAGAR ILLAYARASANENTHAL,2026-11-30,,false,true,no results
+bp_9_kayathar_new_bustand,KAYATHAR NEW BUSTAND,KAYATHAR,9,,,not_found,none,openstreetmap_nominatim,KAYATHAR NEW BUSTAND KAYATHAR,2026-11-30,,false,true,no results
+bp_lap-7_puthiyamputhur,PUTHIYAMPUTHUR,PUTHIYAMPUTHUR,LAP-7,,,duplicate_coordinate,none,openstreetmap_nominatim,"PUTHIYAMPUTHUR, PUTHIYAMPUTHUR, Tamil Nadu, India",2026-11-30,,false,true,Coordinate cleared: OSM candidate matched another distinct stop. Unresolved pending location evidence; candidate group and coordinates are recorded in geo_duplicates.json.
+bp_8_fire_service,FIRE SERVICE,THOOTHUKUDI,8,,,implausible,none,openstreetmap_nominatim,"FIRE SERVICE, THOOTHUKUDI, Tamil Nadu, India",2026-11-30,,false,true,"18.2 km from ""THOOTHUKUDI"""
+bp_29_pillayarkovilstop,PILLAYARKOVILSTOP,KALUGUMALAI,29,,,not_found,none,openstreetmap_nominatim,PILLAYARKOVILSTOP KALUGUMALAI,2026-11-30,,false,true,no results
+bp_15_odaipatti,ODAIPATTI,SATTUR,15,9.286857,77.911766,found,high,openstreetmap_nominatim,"ODAIPATTI, SATTUR, Tamil Nadu, India",2026-11-30,5.17,false,false,name match 100%; 5.2 km from place centre
+bp_lap-8_annai_therasa_nagar_kovilpatti,ANNAI THERASA NAGAR,KOVILPATTI,LAP-8,,,not_found,none,openstreetmap_nominatim,ANNAI THERASA NAGAR KOVILPATTI,2026-11-30,,false,true,no results
+bp_8_madhakovil,MADHAKOVIL,THOOTHUKUDI,8,,,not_found,none,openstreetmap_nominatim,MADHAKOVIL THOOTHUKUDI,2026-11-30,,false,true,no results
+bp_22_new_bus_stand,NEW BUS STAND,THOOTHUKUDI,22,,,skipped_test_data,none,openstreetmap_nominatim,,2026-11-30,,false,true,test data is never geocoded for production
+bp_28_thachanallur,THACHANALLUR,TIRUNELVELI,28,,,implausible,none,openstreetmap_nominatim,"THACHANALLUR, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"25.7 km from ""TIRUNELVELI"""
+bp_lap-12_naduvapatti,NADUVAPATTI,VIRUDHUNAGAR,LAP-12,,,not_found,none,openstreetmap_nominatim,NADUVAPATTI VIRUDHUNAGAR,2026-11-30,,false,true,no results
+bp_lap-12_r_r_nagar_avudaiyapuram_gate,R.R.NAGAR(AVUDAIYAPURAM GATE),VIRUDHUNAGAR,LAP-12,,,not_found,none,openstreetmap_nominatim,R.R.NAGAR(AVUDAIYAPURAM GATE) VIRUDHUNAGAR,2026-11-30,,false,true,no results
+bp_27_naduvapatti,NADUVAPATTI,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,NADUVAPATTI RAJAPALAYAM,2026-11-30,,false,true,no results
+bp_15_river_bridge,RIVER BRIDGE,SATTUR,15,,,not_found,none,openstreetmap_nominatim,RIVER BRIDGE SATTUR,2026-11-30,,false,true,no results
+bp_15_n_subbiahpuram,N.SUBBIAHPURAM,SATTUR,15,,,not_found,none,openstreetmap_nominatim,N.SUBBIAHPURAM SATTUR,2026-11-30,,false,true,no results
+bp_8_new_bus_stand,NEW BUS STAND,THOOTHUKUDI,8,,,skipped_test_data,none,openstreetmap_nominatim,,2026-11-30,,false,true,test data is never geocoded for production
