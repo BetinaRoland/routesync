@@ -71,7 +71,7 @@ bp_lap-4_bus_stand_vk,BUS STAND VK,VILATHIKULAM,LAP-4,,,not_found,none,openstree
 bp_lap-11_gvn_college,GVN COLLEGE,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,GVN COLLEGE ILLAYARASANENTHAL,2026-11-30,,false,true,no results
 bp_9_kayathar_bustand,KAYATHAR BUSTAND,KAYATHAR,9,,,not_found,none,openstreetmap_nominatim,KAYATHAR BUSTAND KAYATHAR,2026-11-30,,false,true,no results
 bp_12_rto_office,RTO OFFICE,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,RTO OFFICE KOVILPATTI,2026-11-30,,false,true,no results
-bp_27_new_bus_stand_rajapalayam,NEW BUS STAND,RAJAPALAYAM,27,9.431230,77.557837,duplicate_coordinate,low,openstreetmap_nominatim,"NEW BUS STAND, RAJAPALAYAM, Tamil Nadu, India",2026-11-30,5.35,false,true,name match 100%; 5.3 km from place centre; shares a coordinate with a different stop
+bp_27_new_bus_stand_rajapalayam,NEW BUS STAND,RAJAPALAYAM,27,,,duplicate_coordinate,none,openstreetmap_nominatim,"NEW BUS STAND, RAJAPALAYAM, Tamil Nadu, India",2026-11-30,,false,true,Coordinate cleared: OSM candidate matched another distinct stop. Unresolved pending location evidence; candidate group and coordinates are recorded in geo_duplicates.json.
 bp_29_shanthi_clinic,SHANTHI CLINIC,SANKARANKOVIL,29,9.174205,77.538208,found,medium,openstreetmap_nominatim,"SHANTHI CLINIC, SANKARANKOVIL, Tamil Nadu, India",2026-11-30,0.56,false,true,name match 50%; 0.6 km from place centre
 bp_29_water_tank,WATER TANK,SANKARANKOVIL,29,,,not_found,none,openstreetmap_nominatim,WATER TANK SANKARANKOVIL,2026-11-30,,false,true,no results
 bp_15_police_station,POLICE STATION,SATTUR,15,,,not_found,none,openstreetmap_nominatim,POLICE STATION SATTUR,2026-11-30,,false,true,no results
@@ -154,7 +154,7 @@ bp_lap-11_sai_nagar,SAI NAGAR,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstre
 bp_24_shanmuga_nagar,SHANMUGA NAGAR,KOVILPATTI,24,,,not_found,none,openstreetmap_nominatim,SHANMUGA NAGAR KOVILPATTI,2026-11-30,,false,true,no results
 bp_lap-4_shanmugatheater,SHANMUGATHEATER,KOVILPATTI,LAP-4,,,not_found,none,openstreetmap_nominatim,SHANMUGATHEATER KOVILPATTI,2026-11-30,,false,true,no results
 bp_lap-8_balaji_nagar,BALAJI NAGAR,MANTHITHOPPU,LAP-8,,,not_found,none,openstreetmap_nominatim,BALAJI NAGAR MANTHITHOPPU,2026-11-30,,false,true,no results
-bp_27_bus_stand,BUS STAND,RAJAPALAYAM,27,9.431230,77.557837,duplicate_coordinate,low,openstreetmap_nominatim,"BUS STAND, RAJAPALAYAM, Tamil Nadu, India",2026-11-30,5.35,false,true,name match 100%; 5.3 km from place centre; two different locations with equal support; shares a coordinate with a different stop
+bp_27_bus_stand,BUS STAND,RAJAPALAYAM,27,,,duplicate_coordinate,none,openstreetmap_nominatim,"BUS STAND, RAJAPALAYAM, Tamil Nadu, India",2026-11-30,,false,true,Coordinate cleared: OSM candidate matched another distinct stop. Unresolved pending location evidence; candidate group and coordinates are recorded in geo_duplicates.json.
 bp_27_nakalamuthanpatti,NAKALAMUTHANPATTI,RAJAPALAYAM,27,,,not_found,none,openstreetmap_nominatim,NAKALAMUTHANPATTI RAJAPALAYAM,2026-11-30,,false,true,no results
 bp_15_prc_depo,PRC DEPO,SATTUR,15,,,not_found,none,openstreetmap_nominatim,PRC DEPO SATTUR,2026-11-30,,false,true,no results
 bp_30_4th_railway_gate,4TH RAILWAY GATE,THOOTHUKUDI,30,,,not_found,none,openstreetmap_nominatim,4TH RAILWAY GATE THOOTHUKUDI,2026-11-30,,false,true,no results
@@ -180,7 +180,7 @@ bp_lap-5_vanaramutti,VANARAMUTTI,KALUGUMALAI,LAP-5,,,not_found,none,openstreetma
 bp_12_loyal_mill_colony,LOYAL MILL COLONY,KOVILPATTI,12,,,not_found,none,openstreetmap_nominatim,LOYAL MILL COLONY KOVILPATTI,2026-11-30,,false,true,no results
 bp_27_new_bus_stand_kovilpatti,NEW BUS STAND,KOVILPATTI,27,,,not_found,none,openstreetmap_nominatim,NEW BUS STAND KOVILPATTI,2026-11-30,,false,true,no results
 bp_lap-4_thitankulam,THITANKULAM,KOVILPATTI,LAP-4,,,not_found,none,openstreetmap_nominatim,THITANKULAM KOVILPATTI,2026-11-30,,false,true,no results
-bp_lap-7_ottapidaram,OTTAPIDARAM,PUTHIYAMPUTHUR,LAP-7,8.873678,78.027214,duplicate_coordinate,low,openstreetmap_nominatim,"OTTAPIDARAM, PUTHIYAMPUTHUR, Tamil Nadu, India",2026-11-30,5.02,false,true,name match 100%; 5.0 km from place centre; shares a coordinate with a different stop
+bp_lap-7_ottapidaram,OTTAPIDARAM,PUTHIYAMPUTHUR,LAP-7,,,duplicate_coordinate,none,openstreetmap_nominatim,"OTTAPIDARAM, PUTHIYAMPUTHUR, Tamil Nadu, India",2026-11-30,,false,true,Coordinate cleared: OSM candidate matched another distinct stop. Unresolved pending location evidence; candidate group and coordinates are recorded in geo_duplicates.json.
 bp_15_venkatachalapuram,VENKATACHALAPURAM,SATTUR,15,9.374774,77.910287,found,high,openstreetmap_nominatim,"VENKATACHALAPURAM, SATTUR, Tamil Nadu, India",2026-11-30,6.75,false,false,name match 100%; 6.7 km from place centre
 bp_7_chennai_silks,CHENNAI SILKS,TIRUNELVELI,7,,,implausible,none,openstreetmap_nominatim,"CHENNAI SILKS, TIRUNELVELI, Tamil Nadu, India",2026-11-30,,false,true,"25.1 km from ""TIRUNELVELI"""
 bp_13_thiyagaraja_nagr,THIYAGARAJA NAGR,TIRUNELVELI,13,,,not_found,none,openstreetmap_nominatim,THIYAGARAJA NAGR TIRUNELVELI,2026-11-30,,false,true,no results
@@ -269,7 +269,7 @@ bp_14_kilavipatti,KILAVIPATTI,DURAIYUR,14,,,not_found,none,openstreetmap_nominat
 bp_3_chatram_pallivasal,CHATRAM PALLIVASAL,THOOTHUKUDI,3,,,not_found,none,openstreetmap_nominatim,CHATRAM PALLIVASAL THOOTHUKUDI,2026-11-30,,false,true,no results
 bp_lap-11_sri_sairam_nagar,SRI SAIRAM NAGAR,ILLAYARASANENTHAL,LAP-11,,,not_found,none,openstreetmap_nominatim,SRI SAIRAM NAGAR ILLAYARASANENTHAL,2026-11-30,,false,true,no results
 bp_9_kayathar_new_bustand,KAYATHAR NEW BUSTAND,KAYATHAR,9,,,not_found,none,openstreetmap_nominatim,KAYATHAR NEW BUSTAND KAYATHAR,2026-11-30,,false,true,no results
-bp_lap-7_puthiyamputhur,PUTHIYAMPUTHUR,PUTHIYAMPUTHUR,LAP-7,8.873678,78.027214,duplicate_coordinate,low,openstreetmap_nominatim,"PUTHIYAMPUTHUR, PUTHIYAMPUTHUR, Tamil Nadu, India",2026-11-30,5.02,false,true,name match 100%; 5.0 km from place centre; shares a coordinate with a different stop
+bp_lap-7_puthiyamputhur,PUTHIYAMPUTHUR,PUTHIYAMPUTHUR,LAP-7,,,duplicate_coordinate,none,openstreetmap_nominatim,"PUTHIYAMPUTHUR, PUTHIYAMPUTHUR, Tamil Nadu, India",2026-11-30,,false,true,Coordinate cleared: OSM candidate matched another distinct stop. Unresolved pending location evidence; candidate group and coordinates are recorded in geo_duplicates.json.
 bp_8_fire_service,FIRE SERVICE,THOOTHUKUDI,8,,,implausible,none,openstreetmap_nominatim,"FIRE SERVICE, THOOTHUKUDI, Tamil Nadu, India",2026-11-30,,false,true,"18.2 km from ""THOOTHUKUDI"""
 bp_29_pillayarkovilstop,PILLAYARKOVILSTOP,KALUGUMALAI,29,,,not_found,none,openstreetmap_nominatim,PILLAYARKOVILSTOP KALUGUMALAI,2026-11-30,,false,true,no results
 bp_15_odaipatti,ODAIPATTI,SATTUR,15,9.286857,77.911766,found,high,openstreetmap_nominatim,"ODAIPATTI, SATTUR, Tamil Nadu, India",2026-11-30,5.17,false,false,name match 100%; 5.2 km from place centre
